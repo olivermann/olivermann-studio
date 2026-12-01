@@ -77,10 +77,10 @@ I defined three audiences for the newsletter:
 
 I set five objectives for the newsletter:
 
-- Put the month's top priority in front of every reader
-- Drive registrations and applications for Innovation UBC's events and programs
-- Drive traffic to Innovation UBC's original stories, supports and resources
-- Celebrate the impact of UBC ventures and researchers who have come through Innovation UBC's programs and services
+- Put the month's top priority in front of every reader.
+- Drive registrations and applications for Innovation UBC's events and programs.
+- Drive traffic to Innovation UBC's original stories, supports and resources.
+- Celebrate the impact of UBC ventures and researchers who have come through Innovation UBC's programs and services.
 - Contribute to the wider ecosystem and practise reciprocity by sharing community events and opportunities.
 
 ### Layout and design
@@ -132,7 +132,7 @@ I organized the newsletter into six sections that map to the objectives. The mos
 <div class="wf-sec"><span class="wf-circle">5</span><p class="wf-st">Community Events and Opportunities</p><div class="mk-bar thin" style="--w:26%;margin-top:12px"></div><div class="mk-li"><i style="--w:86%"></i></div><div class="mk-li"><i style="--w:76%"></i></div><div class="mk-li"><i style="--w:80%"></i></div><div class="mk-bar thin" style="--w:34%;margin-top:14px"></div><div class="mk-li"><i style="--w:78%"></i></div><div class="mk-li"><i style="--w:66%"></i></div></div>
 </div>
 <div class="wf-row eco" style="--d:2.25s">
-<div class="wf-card"><p class="wf-t">6 Resource spotlight</p><p class="wf-o">Objective 3: Drive traffic to resources and supports</p></div>
+<div class="wf-card"><p class="wf-t">6 Resource spotlight</p><p class="wf-o">Objective 3: Drive traffic to supports and resources</p></div>
 <svg aria-hidden="true" class="wf-arrow" viewbox="0 0 64 64"><path d="M6 54 C 18 44, 30 22, 56 8" pathlength="1"></path><path d="M45 6 L57 8 L52 19" pathlength="1"></path></svg>
 <div class="wf-sec end"><span class="wf-circle">6</span><p class="wf-st">Resource Spotlight</p><div class="mk-bar" style="--w:58%;margin-top:12px"></div><div class="mk-line"></div><div class="mk-line" style="--w:84%"></div><div class="mk-line" style="--w:56%"></div><div class="mk-btn"></div></div>
 </div>
