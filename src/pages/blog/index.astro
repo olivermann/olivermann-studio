@@ -34,6 +34,7 @@ const rowExcerpt = (p: (typeof posts)[number]) =>
     <button data-filter="podcast">Podcasts</button>
     <button data-filter="video">Videos</button>
     <button data-filter="research">Research &amp; Indigenous Engagement</button>
+    <button data-filter="event">Events</button>
     <button data-filter="speaking">Speaking &amp; Leadership</button>
   </div>
 
@@ -97,7 +98,7 @@ const rowExcerpt = (p: (typeof posts)[number]) =>
 
 <script>
   // Filters + hash deep links (#case-studies, #writing, #video, #podcast,
-  // #research, #speaking). #storytelling is a combined writing+video+podcast
+  // #research, #events, #speaking). #storytelling is a combined writing+video+podcast
   // view used by the home page link; it has no tab of its own. The Research
   // tab also pulls in posts tagged indigenous-engagement.
   const hashMap: Record<string, string> = {
@@ -107,6 +108,7 @@ const rowExcerpt = (p: (typeof posts)[number]) =>
     podcast: 'podcast',
     research: 'research',
     speaking: 'speaking',
+    events: 'event',
     storytelling: 'storytelling',
   };
   const groups: Record<string, string[]> = {

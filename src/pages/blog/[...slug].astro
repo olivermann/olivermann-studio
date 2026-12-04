@@ -4,7 +4,7 @@ import { getImage, Image } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Lightbox from '../../components/Lightbox.astro';
 import CaseStudyKit from '../../components/CaseStudyKit.astro';
-import { getPublishedPosts, tagLabel, longDate, isExternal } from '../../lib/posts';
+import { getPublishedPosts, tagLabel, longDate, isExternal, isEvent } from '../../lib/posts';
 
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
@@ -22,7 +22,15 @@ const ogImage = d.heroImage
   ? new URL((await getImage({ src: d.heroImage, width: 1200 })).src, Astro.site).href
   : undefined;
 
-const byline = ['Oliver Mann', d.role, longDate(d.date), d.readingTime].filter(Boolean).join(' · ');
+// Event posts: just the role and the event date ("Organizer · April 14, 2026").
+const byline = (isEvent(post) ? [d.role, longDate(d.date)] : ['Oliver Mann', d.role, longDate(d.date), d.readingTime])
+  .filter(Boolean)
+  .join(' · ');
+
+// Event photo gallery: full-size versions for the lightbox.
+const gallery = await Promise.all(
+  d.gallery.map(async (g) => ({ ...g, full: (await getImage({ src: g.src, width: 2000 })).src }))
+);
 ---
 
 <BaseLayout
@@ -70,6 +78,45 @@ const byline = ['Oliver Mann', d.role, longDate(d.date), d.readingTime].filter(B
   <div class="body post-body">
     <Content />
   </div>
+
+  {gallery.length > 0 && (
+    <section class="event-gallery" id="event-gallery" aria-label="Event photos">
+      <div class="eg-head">
+        <h2>Photos</h2>
+        <div class="eg-nav">
+          <button type="button" data-dir="-1" aria-label="Previous photo">&larr;</button>
+          <button type="button" data-dir="1" aria-label="Next photo">&rarr;</button>
+        </div>
+      </div>
+      <div class="eg-track">
+        {gallery.map((g, i) => (
+          <figure>
+            <Image
+              src={g.src}
+              alt={g.alt}
+              widths={[480, 800, 1200]}
+              sizes="(max-width: 600px) 80vw, 700px"
+              loading={i < 2 ? 'eager' : 'lazy'}
+              data-full={g.full}
+              data-index={i}
+            />
+            <figcaption>/ {String(i + 1).padStart(2, '0')}</figcaption>
+          </figure>
+        ))}
+      </div>
+      <div class="eg-progress"><span><i></i></span></div>
+    </section>
+  )}
+  {gallery.length > 0 && (
+    <script is:inline>
+      // Move the gallery to the <div class="gallery-here"></div> spot in the post body, if there is one.
+      (function () {
+        var g = document.getElementById('event-gallery');
+        var slot = document.querySelector('.post-body .gallery-here');
+        if (g && slot) slot.replaceWith(g);
+      })();
+    </script>
+  )}
 
   {d.originalUrl && (
     <div class="origin-note">
@@ -141,6 +188,41 @@ const byline = ['Oliver Mann', d.role, longDate(d.date), d.readingTime].filter(B
 
   .skills { margin-top: 44px; padding-top: 26px; border-top: 1px solid var(--line); }
   .skills h2 { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
+  /* ---------- Event posts: single-row photo gallery ----------
+     Starts at the left edge of the page and runs off the right edge; scroll or swipe sideways. */
+  body:has(.event-gallery) { overflow-x: clip; }
+  .event-gallery { width: 100vw; position: relative; left: 50%; margin: 48px 0 8px -50vw; }
+  .event-gallery .eg-head { max-width: 720px; margin: 0 auto; padding: 0 clamp(24px, 6vw, 80px); display: flex; justify-content: space-between; align-items: center; }
+  .body .event-gallery h2, .event-gallery h2 { margin: 0; font-weight: 800; font-size: 20px; letter-spacing: -0.01em; }
+  .eg-nav { display: flex; gap: 8px; }
+  .eg-nav button { width: 38px; height: 38px; border: 1px solid var(--line); background: #fff; border-radius: 50%; font-size: 16px; cursor: pointer; color: var(--text); }
+  .eg-nav button:hover { border-color: var(--text); }
+  .eg-track { margin-top: 18px; display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .eg-track::-webkit-scrollbar { display: none; }
+  .eg-track figure { flex: 0 0 auto; scroll-snap-align: start; margin: 0; }
+  .eg-track figure:last-child { margin-right: clamp(24px, 6vw, 80px); }
+  .body .eg-track img, .eg-track img { height: clamp(240px, 40vw, 440px); width: auto; max-width: none; margin: 0; display: block; background: var(--ph); cursor: zoom-in; }
+  .eg-track figcaption { margin-top: 8px; font-size: 12px; letter-spacing: 0.1em; color: var(--muted); }
+  .eg-progress { max-width: 720px; margin: 20px auto 0; padding: 0 clamp(24px, 6vw, 80px); }
+  .eg-progress span { display: block; width: 120px; height: 2px; background: var(--line); position: relative; overflow: hidden; }
+  .eg-progress i { position: absolute; left: 0; top: 0; height: 100%; width: 20%; background: var(--text); }
+  @media (max-width: 600px) { .eg-nav { display: none; } }
+  .body ul.event-details { margin-top: 20px; }
+  .body ul.event-details strong { color: var(--text); }
+  .body ul.agenda { list-style: none; margin-left: 0; }
+  .body ul.agenda li { display: grid; grid-template-columns: 92px 1fr; margin: 0; padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .body ul.agenda li:last-child { border-bottom: 0; }
+  .body ul.agenda li strong { color: var(--text); font-variant-numeric: tabular-nums; }
+  .body ul.ventures { columns: 2; column-gap: 32px; }
+  .body ul.ventures li { break-inside: avoid; }
+  @media (max-width: 560px) { .body ul.ventures { columns: 1; } }
+  .body ul.event-links { list-style: none; margin-left: 0; }
+  .body ul.event-links li { margin: 0; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .body ul.event-links li:last-child { border-bottom: 0; }
+  .body ul.event-links a { text-decoration: none; font-weight: 500; color: var(--text); }
+  .body ul.event-links a::after { content: " \2197"; color: var(--muted); }
+  .body ul.event-links a:hover { text-decoration: underline; }
+
   .back { display: inline-block; margin-top: 44px; font-size: 12px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; }
 
   /* ---------- Long research posts (wrap the post body in <div class="long-post">) ----------
@@ -207,7 +289,7 @@ const byline = ['Oliver Mann', d.role, longDate(d.date), d.readingTime].filter(B
 <script>
   // Open post body images in the shared lightbox. Body images are plain
   // Markdown, so this wires them up without any component syntax in posts.
-  const imgs = Array.from(document.querySelectorAll<HTMLImageElement>('.post-body img'));
+  const imgs = Array.from(document.querySelectorAll<HTMLImageElement>('.post-body img')).filter((img) => !img.closest('.event-gallery'));
   if (imgs.length) {
     const lb = (window as any).omLightbox;
     const items = imgs.map((img) => ({ src: img.currentSrc || img.src, alt: img.alt }));
@@ -218,6 +300,36 @@ const byline = ['Oliver Mann', d.role, longDate(d.date), d.readingTime].filter(B
       });
     });
     void items;
+  }
+
+  // Event gallery: arrow buttons, progress bar, and full-size photos in the shared lightbox.
+  const egTrack = document.querySelector<HTMLElement>('.eg-track');
+  if (egTrack) {
+    const bar = document.querySelector<HTMLElement>('.eg-progress i');
+    const update = () => {
+      const max = egTrack.scrollWidth - egTrack.clientWidth;
+      if (bar) bar.style.left = (max > 0 ? egTrack.scrollLeft / max : 0) * 80 + '%';
+    };
+    egTrack.addEventListener('scroll', update, { passive: true });
+    update();
+    const figs = Array.from(egTrack.querySelectorAll<HTMLElement>('figure'));
+    document.querySelectorAll<HTMLButtonElement>('.eg-nav button').forEach((b) => {
+      b.addEventListener('click', () => {
+        const x = egTrack.scrollLeft;
+        const offs = figs.map((f) => f.offsetLeft - egTrack.offsetLeft);
+        let target = b.dataset.dir === '1' ? offs.find((o) => o > x + 4) : [...offs].reverse().find((o) => o < x - 4);
+        if (target === undefined) target = b.dataset.dir === '1' ? egTrack.scrollWidth : 0;
+        egTrack.scrollTo({ left: target, behavior: 'smooth' });
+      });
+    });
+    const gImgs = Array.from(egTrack.querySelectorAll<HTMLImageElement>('img'));
+    gImgs.forEach((img, i) => {
+      img.addEventListener('click', () => {
+        const lb = (window as any).omLightbox;
+        lb.setItems(gImgs.map((im) => ({ src: im.dataset.full || im.currentSrc || im.src, alt: im.alt })));
+        lb.open(i);
+      });
+    });
   }
 
   // Prompt blocks: every fenced code block in a post body gets a "Prompt" bar and a Copy button.
