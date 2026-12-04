@@ -1,7 +1,7 @@
 ---
 // Shared lightbox, used by the Photography page and by images inside blog posts.
 // Pages register their image set via window.omLightbox.setItems([...]) and call
-// window.omLightbox.open(index). Items: { src, alt, caption?, album? }.
+// window.omLightbox.open(index). Items: { src, alt, caption?, album?, people?, story?, link? }.
 ---
 
 <div class="lightbox" id="om-lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
@@ -13,7 +13,7 @@
 </div>
 
 <script>
-  type LbItem = { src: string; alt: string; caption?: string; album?: string };
+  type LbItem = { src: string; alt: string; caption?: string; album?: string; people?: string; story?: string; link?: string };
 
   const box = document.getElementById('om-lightbox')!;
   const img = document.getElementById('om-lb-img') as HTMLImageElement;
@@ -29,15 +29,28 @@
     img.src = it.src;
     img.alt = it.alt;
     captionEl.textContent = '';
-    if (it.caption) captionEl.append(it.caption);
-    if (it.album) {
+    box.classList.toggle('has-people', Boolean(it.people));
+    const addLink = (cls: string, href: string, text: string) => {
       const a = document.createElement('a');
-      a.className = 'album-link';
-      a.href = it.album;
+      a.className = cls;
+      a.href = href;
       a.target = '_blank';
       a.rel = 'noopener';
-      a.innerHTML = 'View full album on Flickr &#8599;';
+      a.textContent = text;
       captionEl.append(a);
+    };
+    if (it.story) addLink('story-link', it.story, `${it.caption || 'Read the story'} \u2197`);
+    else if (it.caption) captionEl.append(it.caption);
+    if (it.people) {
+      const p = document.createElement('span');
+      p.className = 'lb-people';
+      p.textContent = `Left to right: ${it.people}`;
+      captionEl.append(p);
+    }
+    if (it.album) addLink('album-link', it.album, 'View full album on Flickr \u2197');
+    if (it.link) {
+      const label = it.link.includes('linkedin.com') ? 'View the LinkedIn post' : 'Read the story';
+      addLink('album-link', it.link, `${label} \u2197`);
     }
   }
 
