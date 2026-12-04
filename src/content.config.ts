@@ -76,12 +76,27 @@ const photos = defineCollection({
       id: z.string(),
       src: z.string().min(1),
       alt: z.string().min(1, 'Every photo needs descriptive alt text.'),
-      category: z.enum(['portrait', 'event']),
+      category: z.enum(['headshot', 'event', 'creative']),
       date: z.coerce.date(),
       caption: z.string().optional(),
+      people: z.string().optional(),
+      storyUrl: z.string().url().optional(),
       flickrAlbum: z.string().url().optional(),
+      linkUrl: z.string().url().optional(),
     })
     .superRefine((p, ctx) => {
+      if (p.storyUrl && p.category !== 'headshot') {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          message: `storyUrl is only allowed on headshot photos (found on "${p.src}").`,
+        });
+      }
+      if (p.linkUrl && p.category !== 'event') {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          message: `linkUrl is only allowed on event photos (found on "${p.src}").`,
+        });
+      }
       if (p.flickrAlbum && p.category !== 'event') {
         ctx.addIssue({
           code: z.ZodIssueCode.custom,
