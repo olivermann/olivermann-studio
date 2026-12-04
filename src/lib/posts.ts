@@ -10,6 +10,7 @@ export const TYPE_LABELS: Record<string, string> = {
   research: 'Research',
   speaking: 'Speaking',
   'indigenous-engagement': 'Indigenous Engagement',
+  event: 'Event',
 };
 
 const STORY_TYPES = ['writing', 'video', 'podcast'];
@@ -46,6 +47,15 @@ export function researchRowPosts(posts: Post[], excludeId?: string): Post[] {
 /** Speaking & Leadership posts. */
 export function speakingPosts(posts: Post[]): Post[] {
   return posts.filter((p) => p.data.types.includes('speaking'));
+}
+
+/** Event posts (newest first). */
+export function eventPosts(posts: Post[]): Post[] {
+  return posts.filter((p) => p.data.types.includes('event'));
+}
+
+export function isEvent(post: Post): boolean {
+  return post.data.types.includes('event');
 }
 
 /** Where a post's card should link: out to the published piece, or to its hosted page. */
