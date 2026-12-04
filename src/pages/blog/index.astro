@@ -7,13 +7,16 @@ import {
   isExternal,
   tagLabel,
   shortDate,
+  isEvent,
 } from '../../lib/posts';
 
 const posts = await getPublishedPosts();
 
 // For speaking entries the role leads the excerpt on this page ("Moderator. ...").
+// Event entries show the role in the label above the title instead ("Organizer").
 const rowExcerpt = (p: (typeof posts)[number]) =>
-  p.data.role ? `${p.data.role}. ${p.data.excerpt}` : p.data.excerpt;
+  p.data.role && !isEvent(p) ? `${p.data.role}. ${p.data.excerpt}` : p.data.excerpt;
+const rowLabel = (p: (typeof posts)[number]) => (isEvent(p) && p.data.role ? p.data.role : tagLabel(p));
 ---
 
 <BaseLayout
@@ -50,7 +53,7 @@ const rowExcerpt = (p: (typeof posts)[number]) =>
         <PostThumb post={p} widths={[240, 480]} sizes="190px" />
         <div>
           <div class="meta">
-            <span>{tagLabel(p)}</span>
+            <span>{rowLabel(p)}</span>
             <span class="date">{shortDate(p.data.date)}</span>
             {isExternal(p) && <span class="out">&#8599;</span>}
           </div>
@@ -65,9 +68,10 @@ const rowExcerpt = (p: (typeof posts)[number]) =>
 
 <style>
   main { max-width: 900px; margin: 0 auto; padding: 0 clamp(24px, 6vw, 80px); }
-  .intro { text-align: center; margin: clamp(28px, 6vh, 56px) auto 0; }
-  .intro h1 { font-weight: 800; font-size: clamp(32px, 4.6vw, 46px); letter-spacing: -0.02em; }
-  .intro p { margin-top: 14px; font-size: 14.5px; color: var(--muted); }
+  /* Intro matches the Photography page: centred heading, then a 720px column of left-aligned muted text. */
+  .intro { margin: clamp(24px, 5vh, 44px) auto 0; }
+  .intro h1 { text-align: center; font-weight: 800; font-size: clamp(32px, 4.6vw, 46px); letter-spacing: -0.02em; }
+  .intro p { max-width: 720px; margin: 18px auto 0; text-align: left; font-size: 14.5px; line-height: 1.7; color: var(--muted); }
   .filters { justify-content: center; margin: 36px 0 8px; }
   .posts { margin-top: 24px; }
   .post {
