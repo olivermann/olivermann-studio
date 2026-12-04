@@ -105,7 +105,10 @@ Photos are driven by one data file: `src/data/photos.yaml`. Image files live in 
 ```yaml
 - src: "my-new-photo.jpg"
   alt: "Descriptive alt text: who or what is in the photo"
-  category: portrait
+  category: headshot
+  caption: "Person or team name"
+  storyUrl: "https://example.com/story"
+  people: "First Person and Second Person"
   date: 2026-08-01
 ```
 
@@ -118,7 +121,9 @@ For event photos you can also add:
 
 Notes:
 
-- `category` must be exactly `portrait` or `event`.
+- `category` must be exactly `headshot`, `event` or `creative`.
+- `storyUrl` (headshots only) turns the caption into a link. `people` lists names from left to right. Both are optional.
+- `linkUrl` (event photos only) links to a LinkedIn post or story.
 - `date` is the date taken; the gallery is ordered newest first.
 - `flickrAlbum` is only allowed on `event` photos. It adds the "View full album on Flickr" link in the lightbox.
 - Every photo needs `alt` text. The build fails with a clear error if `alt` is missing or `category` has a typo, so mistakes can't silently break the page.
