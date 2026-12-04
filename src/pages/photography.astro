@@ -127,9 +127,13 @@ const gallery = await Promise.all(
 
   .filters { justify-content: center; gap: clamp(20px, 4vw, 44px); margin: 20px 0 32px; }
 
-  .grid { columns: 3; column-gap: 28px; padding: 0 clamp(24px, 6vw, 80px); max-width: 1400px; margin: 0 auto; }
-  @media (max-width: 900px) { .grid { columns: 2; column-gap: 20px; } }
-  @media (max-width: 560px) { .grid { columns: 1; } }
+  /* Masonry, ordered left to right by row. CSS columns is the no-JS fallback;
+     the script below deals photos round-robin into .col wrappers (1 2 3 / 4 5 6). */
+  .grid { --cols: 3; --gap: 28px; columns: var(--cols); column-gap: var(--gap); padding: 0 clamp(24px, 6vw, 80px); max-width: 1400px; margin: 0 auto; }
+  @media (max-width: 900px) { .grid { --cols: 2; --gap: 20px; } }
+  @media (max-width: 560px) { .grid { --cols: 1; } }
+  .grid.rows-js { columns: auto; display: flex; align-items: flex-start; gap: var(--gap); }
+  .grid :global(.col) { flex: 1 1 0; min-width: 0; }
   .grid figure { break-inside: avoid; margin: 0 0 28px; cursor: zoom-in; position: relative; overflow: hidden; }
   .grid figure :global(img) { width: 100%; height: auto; display: block; transition: transform 0.4s ease, opacity 0.4s ease; }
   .grid figure:hover :global(img) { transform: scale(1.015); }
@@ -155,6 +159,35 @@ const gallery = await Promise.all(
     }))
   );
 
+  // Row-first masonry: distribute visible photos round-robin across columns.
+  const grid = document.getElementById('grid')!;
+  let lastCols = 0;
+  let lastFilter = '';
+  function layout(force = false) {
+    const cols = parseInt(getComputedStyle(grid).getPropertyValue('--cols')) || 1;
+    if (!force && cols === lastCols && currentFilter === lastFilter) return;
+    lastCols = cols;
+    lastFilter = currentFilter;
+    const columns = Array.from({ length: cols }, () => {
+      const c = document.createElement('div');
+      c.className = 'col';
+      return c;
+    });
+    let n = 0;
+    figures.forEach((f) => {
+      const hidden = currentFilter !== 'all' && f.dataset.category !== currentFilter;
+      // Hidden figures still need a home; park them in the first column.
+      (hidden ? columns[0] : columns[n++ % cols]).appendChild(f);
+    });
+    grid.replaceChildren(...columns);
+    grid.classList.add('rows-js');
+  }
+  let resizeTimer: number | undefined;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(() => layout(), 120);
+  });
+
   let currentFilter = 'all';
   const visibleIndices = () =>
     figures
@@ -178,8 +211,10 @@ const gallery = await Promise.all(
           currentFilter !== 'all' && f.dataset.category !== currentFilter
         );
       });
+      layout();
     });
   });
+  layout(true);
 </script>
 
 <script>
