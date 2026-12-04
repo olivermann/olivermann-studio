@@ -243,6 +243,9 @@ a:hover { text-decoration: underline; }
 .lightbox-stage img { max-width: 100%; max-height: 100%; display: block; box-shadow: 0 12px 60px rgba(0, 0, 0, 0.5); }
 .lightbox-caption { position: absolute; left: 0; right: 0; bottom: 28px; text-align: center; color: rgba(255, 255, 255, 0.85); font-size: 13px; padding: 0 24px; }
 .lightbox-caption .album-link { display: inline-block; margin-left: 14px; color: #fff; text-decoration: underline; letter-spacing: 0.04em; }
+.lightbox-caption .story-link { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.lightbox-caption .lb-people { display: block; max-width: 760px; margin: 4px auto 0; font-size: 12px; line-height: 1.5; }
+.lightbox.has-people .lightbox-stage { bottom: 128px; }
 .lightbox button { position: absolute; background: none; border: none; cursor: pointer; color: rgba(255, 255, 255, 0.75); font-size: 30px; line-height: 1; padding: 16px; transition: color 0.2s; }
 .lightbox button:hover { color: #fff; }
 .lb-close { top: 12px; right: 16px; }
@@ -255,4 +258,6 @@ a:hover { text-decoration: underline; }
   .lb-next { right: 20%; }
   .lightbox-caption { bottom: 8px; }
   .lightbox-caption .album-link { display: block; margin: 4px 0 0; }
+  .lightbox.has-people .lightbox-stage { bottom: 188px; }
+  .lightbox.has-people .lb-prev, .lightbox.has-people .lb-next { bottom: 120px; }
 }
