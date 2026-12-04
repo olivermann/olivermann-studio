@@ -13,6 +13,7 @@ const POST_TYPES = [
   'research',
   'speaking',
   'indigenous-engagement',
+  'event',
 ] as const;
 
 const blog = defineCollection({
@@ -28,7 +29,7 @@ const blog = defineCollection({
         date: z.date(),
         types: z.array(z.enum(POST_TYPES)).nonempty(),
         draft: z.boolean().default(false),
-        role: z.string().optional(), // speaking posts: "Moderator", "Speaker", etc.
+        role: z.string().optional(), // speaking posts: "Moderator", "Speaker", etc. Event posts: "Organizer" or "Co-organizer".
         readingTime: z.string().optional(), // e.g. "11 min read", shown at the end of the byline
         skillsTags: z.array(z.string()).default([]),
         heroImage: image().optional(),
@@ -36,6 +37,12 @@ const blog = defineCollection({
         heroCaption: z.string().optional(), // optional visible caption under the hero image (simple HTML links allowed, e.g. photo credits)
         heroVideoId: z.string().optional(),
         excerpt: z.string().min(1),
+        // Event posts: a single-row photo gallery (5 to 10 photos), in display order.
+        // Put <div class="gallery-here"></div> in the post body where the gallery should appear;
+        // without it, the gallery shows at the end of the post.
+        gallery: z
+          .array(z.object({ src: image(), alt: z.string().min(1, 'Every gallery photo needs alt text.') }))
+          .default([]),
         featured: z.boolean().default(false),
         featuredRank: z.number().int().min(1).max(4).optional(),
         // Republished stories: shows an "originally published on ..." note at the bottom of the post.
