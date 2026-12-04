@@ -6,6 +6,7 @@ import {
   featuredPosts,
   storytellingPosts,
   speakingPosts,
+  eventPosts,
   postHref,
   isExternal,
   shortDate,
@@ -33,6 +34,9 @@ const researchRows = RESEARCH_ROW_IDS.map((id) => posts.find((p) => p.id === id)
 );
 const researchLead =
   "My MA research examines how Canada's largest universities can use communications and storytelling to advance truth and reconciliation and strengthen their relationships with Indigenous partners.";
+
+// Events: latest 3 on the home page. The card excerpt starts with the event date.
+const events = eventPosts(posts).slice(0, 3);
 
 // 5.5 Speaking & Leadership: latest 3 on the home page.
 const speaking = speakingPosts(posts).slice(0, 3);
@@ -168,6 +172,30 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
       <a class="view-more" href="/blog/#research">View more &rarr;</a>
     </div>
   </section>
+
+  <!-- Events: latest 3, same card format as Speaking & Leadership -->
+  {events.length > 0 && (
+    <section class="fade-in">
+      <div class="section-head">
+        <h2>Events</h2>
+      </div>
+      <div class="cards">
+        {events.map((p) => (
+          <a class="card" href={postHref(p)}>
+            <PostThumb post={p} />
+            <div class="meta">
+              {p.data.role && <span>{p.data.role}</span>}
+            </div>
+            <h3 class="title">{p.data.title}</h3>
+            <p class="excerpt">{longDate(p.data.date)} | {p.data.excerpt}</p>
+          </a>
+        ))}
+      </div>
+      <div class="view-more-row">
+        <a class="view-more" href="/blog/#events">View more &rarr;</a>
+      </div>
+    </section>
+  )}
 
   <!-- 5.5 Speaking & Leadership -->
   <section class="fade-in">
