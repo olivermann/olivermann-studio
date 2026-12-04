@@ -351,13 +351,6 @@
   linkUrl: "https://innovation.ubc.ca/stories/inside-ubcs-labs-research-powering-next-wave-innovation"
 
 # ---- Events (2026) ----
-- src: "cohort-day-june-2026-session-16.jpg"
-  alt: "Two presenters sharing a laugh at the front of the room during Venture Founder Session 16"
-  category: event
-  date: 2026-06-25
-  caption: "Cohort Day June 2026: Venture Founder Session 16"
-  flickrAlbum: "https://www.flickr.com/photos/163166916@N03/albums/72177720334415383/"
-
 - src: "web-summit-2026-climate-innovation-zone.jpg"
   alt: "Panel discussion on stage in the Climate Innovation Zone at Web Summit 2026"
   category: event
