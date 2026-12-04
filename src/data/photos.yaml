@@ -4,11 +4,358 @@
 # Fields:
 #   src:         filename inside src/assets/photos/ (required)
 #   alt:         descriptive alt text (required)
-#   category:    portrait | event (required)
+#   category:    headshot | event | creative (required)
 #   date:        YYYY-MM-DD, date taken (required, drives the order)
 #   caption:     optional, shown in the lightbox
+#   people:      optional, names from left to right, shown under the caption
+#   storyUrl:    optional, headshots only. Makes the caption a link.
 #   flickrAlbum: optional, event photos only. Renders the
 #                "View full album on Flickr" link in the lightbox.
+#   linkUrl:     optional, event photos only. For a LinkedIn post or story.
+
+# ---- Headshots ----
+- src: "headshot-hassan-pardawalla.jpg"
+  alt: "Professional headshot of Hassan Pardawalla in a blue blazer on a wooden staircase"
+  category: headshot
+  date: 2026-06-25
+  caption: "Hassan Pardawalla"
+  storyUrl: "https://innovation.ubc.ca/news/december-12-2026/mentor-spotlight-hassan-pardawalla"
+
+- src: "headshot-wei-chou.jpg"
+  alt: "Professional headshot of Wei Chou on a wooden staircase"
+  category: headshot
+  date: 2026-06-25
+  caption: "Wei Chou"
+  storyUrl: "https://innovation.ubc.ca/stories/mentor-spotlight-wei-chou"
+
+- src: "headshot-barry.jpg"
+  alt: "Torrin Pataki and Griffin Velichko of Barry standing on a tree-lined lawn"
+  category: headshot
+  date: 2026-07-13
+  caption: "Barry"
+  people: "Torrin Pataki and Griffin Velichko"
+  storyUrl: "https://innovation.ubc.ca/stories/venture-founder-alumni-spotlight-barry-ai"
+
+- src: "headshot-sandi-swa.jpg"
+  alt: "Professional headshot of Sandi Swa outdoors with autumn trees behind her"
+  category: headshot
+  date: 2026-09-24
+  caption: "Sandi Swa"
+  storyUrl: "https://innovation.ubc.ca/stories/staff-spotlight-sandi-swa-technology-transfer-manager"
+
+- src: "headshot-cryo-analytics.jpg"
+  alt: "The Cryo Analytics team on a wooden staircase"
+  category: headshot
+  date: 2026-06-25
+  caption: "Cryo Analytics"
+  people: "Paris Salamon, Annalise Tsoromocos and Paul Bieber"
+  storyUrl: "https://innovation.ubc.ca/stories/venture-founder-alumni-spotlight-cryo-analytics"
+
+- src: "headshot-tracey-gordon.jpg"
+  alt: "Professional headshot of Tracey Gordon on a wooden staircase"
+  category: headshot
+  date: 2026-06-25
+  caption: "Tracey Gordon"
+  storyUrl: "https://innovation.ubc.ca/stories/mentor-spotlight-tracey-gordon"
+
+- src: "headshot-immunowell.jpg"
+  alt: "Shirin Kalyan and Neeraja Punde of ImmunoWell beside a glass building"
+  category: headshot
+  date: 2026-08-19
+  caption: "ImmunoWell"
+  people: "Shirin Kalyan and Neeraja Punde"
+  storyUrl: "https://innovation.ubc.ca/stories/venture-founder-alumni-spotlight-shirin-kalyan-and-immunowell"
+
+- src: "headshot-adam-thomas-clare-team.jpg"
+  alt: "Dr. Adam Thomas Clare's team beside an industrial robot in a UBC lab"
+  category: headshot
+  date: 2026-08-20
+  caption: "Dr. Adam Thomas Clare's team"
+  people: "Dr. Adam Clare, Nick Barclay (MASc. student), Lauren Bogo (MASc. student), John Atkins (PhD fellow), Matthieu Trochet (Placement Student). Department of Mechanical Engineering, UBC."
+  storyUrl: "https://innovation.ubc.ca/stories/right-solution-canada-ubc-engineers-are-innovating-tools-advance-national"
+
+- src: "headshot-karen-cheung-team.jpg"
+  alt: "Dr. Karen Cheung's team in lab coats in their UBC lab"
+  category: headshot
+  date: 2026-08-13
+  caption: "Dr. Karen Cheung's team"
+  people: "Lauren Puumala, PhD candidate, Dr. Karen Cheung, Professor, Kowsar Heydari, Master's student"
+  storyUrl: "https://innovation.ubc.ca/stories/change-chemistry-and-everything-changes-ubc-researchers-pioneering-new-era"
+
+- src: "headshot-peter-idoko.jpg"
+  alt: "Professional headshot of Peter Idoko on a wooden staircase"
+  category: headshot
+  date: 2026-06-25
+  caption: "Peter Idoko"
+  storyUrl: "https://innovation.ubc.ca/stories/venture-founder-alumni-spotlight-peter-idoko-and-circuit"
+
+- src: "headshot-austin-lee.jpg"
+  alt: "Professional headshot of Austin Lee on a tree-lined path"
+  category: headshot
+  date: 2026-08-19
+  caption: "Austin Lee"
+  storyUrl: "https://innovation.ubc.ca/stories/staff-spotlight-austin-lee-technology-transfer-manager"
+
+- src: "headshot-thibaud-bastian.jpg"
+  alt: "Professional headshot of Thibaud Bastian with arms crossed on a wooden staircase"
+  category: headshot
+  date: 2026-06-25
+  caption: "Thibaud Bastian"
+  storyUrl: "https://innovation.ubc.ca/stories/mentor-spotlight-thibaud-bastian"
+
+- src: "headshot-dave-eto.jpg"
+  alt: "Professional headshot of Dave Eto outside a glass building"
+  category: headshot
+  date: 2026-07-15
+  caption: "Dave Eto"
+  storyUrl: "https://innovation.ubc.ca/stories/dave-eto-and-sbi-substituting-fat-with-chia-seeds"
+
+- src: "headshot-tendaii-makena.jpg"
+  alt: "Professional headshot of Tendaii Makena in front of green leaves"
+  category: headshot
+  date: 2026-08-05
+  caption: "Tendaii Makena"
+  storyUrl: "https://innovation.ubc.ca/stories/work-learn-spotlight-meet-tendaii-makena-innovation-ubcs-engagement-assistant"
+
+- src: "headshot-feng-jiang-team.jpg"
+  alt: "Dr. Feng Jiang's team in lab coats holding material samples and a vest"
+  category: headshot
+  date: 2026-07-30
+  caption: "Dr. Feng Jiang's team"
+  storyUrl: "https://innovation.ubc.ca/stories/how-ubc-turns-wood-waste-sustainable"
+
+- src: "headshot-julia-antoniw.jpg"
+  alt: "Professional headshot of Julia Antoniw beside a glass walkway"
+  category: headshot
+  date: 2026-07-30
+  caption: "Julia Antoniw"
+  storyUrl: "https://innovation.ubc.ca/stories/staff-spotlight-julia-antoniw-technology-transfer-manager"
+
+- src: "headshot-hasnaa-fatehi.jpg"
+  alt: "Professional headshot of Hasnaa Fatehi on a wooden staircase"
+  category: headshot
+  date: 2026-06-25
+  caption: "Hasnaa Fatehi"
+  storyUrl: "https://innovation.ubc.ca/stories/mentor-spotlight-hasnaa-fatehi"
+
+- src: "headshot-ryan-carter.jpg"
+  alt: "Professional headshot of Ryan Carter on a wooden staircase"
+  category: headshot
+  date: 2026-06-25
+  caption: "Ryan Carter"
+  storyUrl: "https://innovation.ubc.ca/stories/meet-ryan-carter-innovation-ubcs-venture-founder-program-specialist"
+
+- src: "headshot-ariane-fernandes.jpg"
+  alt: "Professional headshot of Ariane Fernandes on a wooden staircase"
+  category: headshot
+  date: 2026-06-25
+  caption: "Ariane Fernandes"
+  storyUrl: "https://innovation.ubc.ca/stories/ariane-fernandes-canopy-bioproducts"
+
+- src: "headshot-2026-venture-development-specialists.jpg"
+  alt: "Innovation UBC's 2026 Venture Development Specialists in front of a concrete wall"
+  category: headshot
+  date: 2026-06-01
+  caption: "2026 Venture Development Specialists"
+  people: "Darryl Mah, Drew Blackmun, Nkemdilim Okwuchi, Lisa Popplewell, and Mitchell Liebrecht"
+  storyUrl: "https://innovation.ubc.ca/stories/meet-innovation-ubcs-2026-venture-development-specialists"
+
+- src: "headshot-mitchell-liebrecht.jpg"
+  alt: "Professional headshot of Mitchell Liebrecht beside a glass wall"
+  category: headshot
+  date: 2026-06-01
+  caption: "Mitchell Liebrecht"
+  storyUrl: "https://innovation.ubc.ca/stories/meet-innovation-ubcs-2026-venture-development-specialists#:~:text=as%20they%20grow.-,Mitchell%20Liebrecht,-(he/him/his"
+
+- src: "headshot-lisa-popplewell.jpg"
+  alt: "Professional headshot of Lisa Popplewell in front of green leaves"
+  category: headshot
+  date: 2026-06-01
+  caption: "Lisa Popplewell"
+  storyUrl: "https://innovation.ubc.ca/stories/meet-innovation-ubcs-2026-venture-development-specialists#:~:text=the%20VDS%20team-,Lisa%20Popplewell,-(she/her/hers"
+
+- src: "headshot-drew-blackmun.jpg"
+  alt: "Professional headshot of Drew Blackmun in front of green leaves"
+  category: headshot
+  date: 2026-06-01
+  caption: "Drew Blackmun"
+  storyUrl: "https://innovation.ubc.ca/stories/meet-innovation-ubcs-2026-venture-development-specialists#:~:text=and%20quick%20iterations.-,Drew%20Blackmun,-(he/him/his"
+
+- src: "headshot-nkemdilim-okwuchi.jpg"
+  alt: "Professional headshot of Nkemdilim Okwuchi in a blue blazer beside a glass wall"
+  category: headshot
+  date: 2026-06-01
+  caption: "Nkemdilim Okwuchi"
+  storyUrl: "https://innovation.ubc.ca/stories/meet-innovation-ubcs-2026-venture-development-specialists#:~:text=through%20our%20projects.-,Nkemdilim%20Okwuchi%20%C2%A0,-Home%20Country%3A"
+
+- src: "headshot-darryl-mah.jpg"
+  alt: "Professional headshot of Darryl Mah in front of green leaves"
+  category: headshot
+  date: 2026-06-01
+  caption: "Darryl Mah"
+  storyUrl: "https://innovation.ubc.ca/stories/meet-innovation-ubcs-2026-venture-development-specialists#:~:text=I%20really%20appreciate.-,Darryl%20Mah,-(he/him/his"
+
+- src: "headshot-ian-bell.jpg"
+  alt: "Professional headshot of Ian Bell on a tree-lined walkway"
+  category: headshot
+  date: 2026-06-01
+  caption: "Ian Bell"
+  storyUrl: "https://innovation.ubc.ca/stories/leadership-qa-innovation-ubcs-new-associate-director-innovation-partnerships"
+
+- src: "headshot-kriesha-pradhan.jpg"
+  alt: "Professional headshot of Kriesha Pradhan on a wooden staircase"
+  category: headshot
+  date: 2026-03-11
+  caption: "Kriesha Pradhan"
+  storyUrl: "https://innovation.ubc.ca/news/march-03-2026/work-learn-qa-meet-kriesha-pradhan-innovation-ubcs-engagement-assistant"
+
+- src: "headshot-audrey-rosyadi.jpg"
+  alt: "Professional headshot of Audrey Rosyadi on a wooden staircase"
+  category: headshot
+  date: 2026-03-11
+  caption: "Audrey Rosyadi"
+  storyUrl: "https://innovation.ubc.ca/news/march-03-2026/work-learn-qa-meet-audrey-rosyadi-innovation-ubcs-digital-marketing-assistant"
+
+- src: "headshot-onconext-therapy.jpg"
+  alt: "The OncoNext Therapy founders standing in a garden"
+  category: headshot
+  date: 2026-04-23
+  caption: "OncoNext Therapy"
+  storyUrl: "https://innovation.ubc.ca/stories/may-05-2026/meet-founders-coming-out-venture-founder-fall-2025-cohort#:~:text=Dr.%20Maryam%20Sharifiachdam%2C%20Dr.%20Cara%20Gaffney%2C%C2%A0and%20Dr.%20Nasim%20Sarrami"
+
+- src: "headshot-david-black.jpg"
+  alt: "Professional headshot of Dr. David Black in a wood-panelled atrium"
+  category: headshot
+  date: 2026-04-22
+  caption: "Dr. David Black"
+  storyUrl: "https://innovation.ubc.ca/stories/may-05-2026/meet-founders-coming-out-venture-founder-fall-2025-cohort#:~:text=real%2Dworld%20impact.%22-,Dr.%20David%20Black,-Co%2DFounder%2C%C2%A0Coact"
+
+- src: "headshot-sabrina-nurmohamed.jpg"
+  alt: "Professional headshot of Dr. Sabrina Nurmohamed in front of outdoor stone steps"
+  category: headshot
+  date: 2026-04-14
+  caption: "Dr. Sabrina Nurmohamed"
+  storyUrl: "https://innovation.ubc.ca/stories/may-05-2026/meet-founders-coming-out-venture-founder-fall-2025-cohort#:~:text=Dr.%20Sabrina%20Nurmohamed"
+
+- src: "headshot-samveer-uppal.jpg"
+  alt: "Professional headshot of Samveer Uppal in front of flowering rhododendrons"
+  category: headshot
+  date: 2026-04-22
+  caption: "Samveer Uppal"
+  storyUrl: "https://innovation.ubc.ca/stories/may-05-2026/meet-founders-coming-out-venture-founder-fall-2025-cohort#:~:text=more%20about%20CheckMark-,Samveer%20Uppal,-Co%2DFounder%2C%20Aisdom"
+
+- src: "headshot-mohammed-abdelaziz.jpg"
+  alt: "Professional headshot of Mohammed Abdelaziz on a tree-lined walkway"
+  category: headshot
+  date: 2026-04-22
+  caption: "Mohammed Abdelaziz"
+  storyUrl: "https://innovation.ubc.ca/stories/may-05-2026/meet-founders-coming-out-venture-founder-fall-2025-cohort#:~:text=more%20about%20Aisdom-,Mohammed%20Abdelaziz,-Founder%20%26%20CEO%2C%20BidConnex"
+
+- src: "headshot-marissa-lithopoulos.jpg"
+  alt: "Professional headshot of Dr. Marissa Lithopoulos in a lab space"
+  category: headshot
+  date: 2026-05-01
+  caption: "Dr. Marissa Lithopoulos"
+  storyUrl: "https://innovation.ubc.ca/impact-updates/stories/beaker-banter-podcast"
+
+- src: "headshot-andrew-johnston.jpg"
+  alt: "Professional headshot of Andrew Johnston in a lab space"
+  category: headshot
+  date: 2026-05-01
+  caption: "Andrew Johnston"
+  storyUrl: "https://innovation.ubc.ca/impact-updates/stories/beaker-banter-podcast"
+
+- src: "headshot-sriram-subramaniam-lab-ubc-life-sciences-day-november-2026.jpg"
+  alt: "A researcher beside a large microscope in the Sriram Subramaniam Lab"
+  category: headshot
+  date: 2026-11-05
+  caption: "Sriram Subramaniam Lab, UBC Life Sciences Day November 2026"
+  storyUrl: "https://innovation.ubc.ca/stories/ubc-life-sciences-day-breakthrough-research-global-impact"
+
+- src: "headshot-venture-founder-fall-2026-cohort.jpg"
+  alt: "Group photo of the Venture Founder fall 2026 cohort outdoors"
+  category: headshot
+  date: 2026-09-10
+  caption: "Venture Founder fall 2026 cohort"
+  storyUrl: "https://innovation.ubc.ca/stories/25-new-ubc-ventures-join-venture-founders-fall-2026-cohort"
+
+- src: "headshot-hatch-venture-builder-winter-2026-cohort.jpg"
+  alt: "Group photo of the HATCH Venture Builder Winter 2026 cohort on the steps of a UBC building"
+  category: headshot
+  date: 2026-01-27
+  caption: "HATCH Venture Builder Winter 2026 cohort"
+  storyUrl: "https://innovation.ubc.ca/news/february-02-2026/meet-ventures-joining-hatch-venture-builder-winter-2026"
+
+- src: "headshot-venture-founder-spring-2026-cohort.jpg"
+  alt: "Group photo of the Venture Founder spring 2026 cohort outside the Robert H. Lee Alumni Centre"
+  category: headshot
+  date: 2026-01-29
+  caption: "Venture Founder spring 2026 cohort"
+  storyUrl: "https://innovation.ubc.ca/news/february-02-2026/meet-51st-venture-founder-cohort"
+
+# ---- Events (added December 2026) ----
+- src: "event-2026-innovation-ubc-fall-social.jpg"
+  alt: "Guests laughing in conversation at the 2026 Innovation UBC Fall Social"
+  category: event
+  date: 2026-10-08
+  caption: "2026 Innovation UBC Fall Social"
+  flickrAlbum: "https://www.flickr.com/photos/163166916@N03/albums/72177720336142498/"
+
+- src: "event-september-2026-venture-mentor-social.jpg"
+  alt: "Guests talking over food at the September 2026 Venture Mentor Social"
+  category: event
+  date: 2026-09-17
+  caption: "Venture Mentor Social, September 2026"
+  flickrAlbum: "https://www.flickr.com/photos/163166916@N03/albums/72177720335734606/"
+
+- src: "event-venture-founder-cohort-day-june-2026.jpg"
+  alt: "Large group photo at Venture Founder Cohort Day, June 2026"
+  category: event
+  date: 2026-06-25
+  caption: "Venture Founder Cohort Day June 2026"
+  flickrAlbum: "https://www.flickr.com/photos/163166916@N03/albums/72177720334415383/with/55359087325/"
+
+- src: "event-hatch-graduation-social-may-2026.jpg"
+  alt: "A team holding a certificate at the HATCH Graduation and Social, May 2026"
+  category: event
+  date: 2026-05-26
+  caption: "HATCH Graduation & Social May 2026"
+  flickrAlbum: "https://www.flickr.com/photos/163166916@N03/albums/72177720333883051/"
+
+- src: "event-ubc-life-sciences-day-november-2026.jpg"
+  alt: "Guests seated at round tables at UBC Life Sciences Day, November 2026"
+  category: event
+  date: 2026-11-05
+  caption: "UBC Life Sciences Day November 2026"
+  flickrAlbum: "https://www.flickr.com/photos/163166916@N03/albums/72177720336964689/with/55642810541"
+
+- src: "event-women-founders-meetup-at-ubc-robson-square-july-2026.jpg"
+  alt: "Attendees in conversation at the Women Founders Meetup at UBC Robson Square"
+  category: event
+  date: 2026-07-27
+  caption: "Women Founders Meetup at UBC Robson Square July 2026"
+  linkUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7486465231867539457/"
+
+- src: "event-venture-founder-orientation-september-2026.jpg"
+  alt: "Panel speakers on stools addressing a room at Venture Founder Orientation, September 2026"
+  category: event
+  date: 2026-09-10
+  caption: "Venture Founder Orientation September 2026"
+  linkUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7505332896623149057/"
+
+- src: "event-bc-business-house-june-2026.jpg"
+  alt: "Group photo on stage at BC Business House, June 2026"
+  category: event
+  date: 2026-06-17
+  caption: "BC Business House June 2026"
+  linkUrl: "https://www.linkedin.com/feed/update/urn:li:activity:7473775087532392448/"
+
+- src: "event-ubc-tech-advantage-tours-may-2026.jpg"
+  alt: "Large group photo outdoors during the UBC Tech Advantage Tours, May 2026"
+  category: event
+  date: 2026-05-11
+  caption: "UBC Tech Advantage Tours May 2026"
+  linkUrl: "https://innovation.ubc.ca/stories/inside-ubcs-labs-research-powering-next-wave-innovation"
 
 # ---- Events (2026) ----
 - src: "cohort-day-june-2026-session-16.jpg"
@@ -53,88 +400,88 @@
   caption: "2026 Venture Founder C51 Orientation"
   flickrAlbum: "https://www.flickr.com/photos/163166916@N03/albums/72177720331790565/"
 
-# ---- Portraits (dates from EXIF) ----
+# ---- Creative (dates from EXIF) ----
 - src: "portrait-red-jacket.jpg"
   alt: "Model in a red jacket reclining on pavement beside a chain-link fence"
-  category: portrait
+  category: creative
   date: 2017-05-06
 
 - src: "portrait-leather-jacket-sky.jpg"
   alt: "Model pulling a leather jacket overhead against a deep blue sky on an industrial street"
-  category: portrait
+  category: creative
   date: 2017-05-06
 
 - src: "portrait-smoke-bw.jpg"
   alt: "Black and white portrait of a model exhaling smoke, hair tied up"
-  category: portrait
+  category: creative
   date: 2017-03-26
 
 - src: "studio-portrait-curls-bw.jpg"
   alt: "Black and white studio portrait of a model with long curls, jacket open"
-  category: portrait
+  category: creative
   date: 2017-03-26
 
 - src: "the-boundary-donoh-10.jpg"
   alt: "Model wearing a multicoloured fur hat with sequins beneath one eye"
-  category: portrait
+  category: creative
   date: 2017-02-25
 
 - src: "the-boundary-donoh-03.jpg"
   alt: "Model reclining in tall dried grass in denim, photographed for The Boundary"
-  category: portrait
+  category: creative
   date: 2017-02-25
 
 - src: "the-boundary-donoh-01.jpg"
   alt: "Model in a patterned blue jacket and grey hoodie photographed against the sea and sky"
-  category: portrait
+  category: creative
   date: 2017-02-25
 
 - src: "terrick-portrait-05.jpg"
   alt: "Portrait of a red-haired model gripping the collar of an olive bomber jacket"
-  category: portrait
+  category: creative
   date: 2017-02-18
 
 - src: "huf-mag-beyond-expectation-08.jpg"
   alt: "HUF Magazine editorial close-up: model with sequin details above the eye, wearing a leather jacket"
-  category: portrait
+  category: creative
   date: 2017-02-12
 
 - src: "huf-mag-beyond-expectation-07.jpg"
   alt: "HUF Magazine editorial: model in a shearling-collared leather jacket standing in winter grassland"
-  category: portrait
+  category: creative
   date: 2017-02-12
 
 - src: "huf-mag-beyond-expectation-03.jpg"
   alt: "HUF Magazine editorial page: model in a flat cap and floral bow tie under a blue sky"
-  category: portrait
+  category: creative
   date: 2017-02-12
 
 - src: "smallville-editorial-09.jpg"
   alt: "Model in a bomber jacket patched with international flags, standing before a snow-covered cabin"
-  category: portrait
+  category: creative
   date: 2017-02-07
 
 - src: "smallville-editorial-01.jpg"
   alt: "Portrait of a model in round glasses and a plaid scarf gazing upward against a blue sky"
-  category: portrait
+  category: creative
   date: 2017-02-07
 
 - src: "ding-deva-editorial-03.jpg"
   alt: "Editorial portrait of two models posed against a blue playground structure by the waterfront"
-  category: portrait
+  category: creative
   date: 2017-01-20
 
 - src: "ding-deva-editorial-05.jpg"
   alt: "Sunlit portrait of a model in a grey tweed coat against a concrete wall"
-  category: portrait
+  category: creative
   date: 2017-01-20
 
 - src: "portrait-grasses-denim.jpg"
   alt: "Model in a black beanie crouched among tall dried grasses in denim"
-  category: portrait
+  category: creative
   date: 2017-01-14
 
 - src: "street-portrait-bw.jpg"
   alt: "High-contrast black and white street portrait of a model with a dark fringe"
-  category: portrait
+  category: creative
   date: 2016-10-05
