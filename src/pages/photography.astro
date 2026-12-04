@@ -39,13 +39,13 @@ const gallery = await Promise.all(
 
 <BaseLayout
   title="Photography · Oliver Mann Studio"
-  description="Portrait and event photography by Oliver Mann, a Vancouver-based photographer."
+  description="Professional headshots and event photography in Vancouver by Oliver Mann."
   active="photography"
 >
 
 <section class="intro">
   <h1>Photography</h1>
-  <p class="story" id="story" role="button" tabindex="0" aria-expanded="false" aria-controls="story-more">I bought my first DSLR, a Canon T3i, to take photos of my band's first tour across <span class="nowrap">Canada.<span class="cue" id="cue" aria-hidden="true"><span id="typed"></span><span class="caret" id="caret"></span></span></span><span class="rest"> When I stopped playing music, I channeled all my creativity into photography. I started by shooting family and friends, loved the bold creativity of fashion, and made a niche in male portraiture. These days, I shoot on a Sony a7 IV. Photos are the new headlines, and I use my photography to make my marketing and storytelling stronger.</span></p>
+  <p class="story" id="story" role="button" tabindex="0" aria-expanded="false" aria-controls="story-more">I bought my first DSLR, a Canon T3i, to take photos of my band's first tour across <span class="nowrap">Canada.<span class="cue" id="cue" aria-hidden="true"><span id="typed"></span><span class="caret" id="caret"></span></span></span><span class="rest"> When I stopped playing music, I channeled all my creativity into photography. I started by shooting family and friends, and then fell in love with taking portraits of people. These days, I shoot on a Sony a7 IV. Photos are the new headlines, and I use my photography to make my marketing and storytelling stronger.</span></p>
   <div class="more" id="story-more">
     <div class="more-inner">
       <p class="featured-label">Featured in</p>
@@ -53,13 +53,14 @@ const gallery = await Promise.all(
       <p class="press-line">Narcity: 14 Incredible Vancouver Photographers You Need to Follow Right Now</p>
     </div>
   </div>
-  <p class="cta">Open to freelance portrait and event photography. <a href="mailto:hello@olivermann.studio">Get in touch</a>.</p>
+  <p class="cta">Open to freelance professional headshot and event photography in Vancouver. <a href="mailto:hello@olivermann.studio">Get in touch</a>.</p>
 </section>
 
 <div class="filters centered" role="tablist" aria-label="Filter photos">
   <button class="active" data-filter="all" role="tab" aria-selected="true">All</button>
-  <button data-filter="portrait" role="tab" aria-selected="false">Portraits</button>
+  <button data-filter="headshot" role="tab" aria-selected="false">Headshots</button>
   <button data-filter="event" role="tab" aria-selected="false">Events</button>
+  <button data-filter="creative" role="tab" aria-selected="false">Creative</button>
 </div>
 
 <div class="grid" id="grid">
@@ -72,6 +73,9 @@ const gallery = await Promise.all(
       data-alt={p.alt}
       data-caption={p.caption}
       data-album={p.flickrAlbum}
+      data-people={p.people}
+      data-story={p.storyUrl}
+      data-link={p.linkUrl}
     >
       <Image
         src={p.meta}
@@ -144,6 +148,9 @@ const gallery = await Promise.all(
       alt: f.dataset.alt || '',
       caption: f.dataset.caption || undefined,
       album: f.dataset.album || undefined,
+      people: f.dataset.people || undefined,
+      story: f.dataset.story || undefined,
+      link: f.dataset.link || undefined,
     }))
   );
 
