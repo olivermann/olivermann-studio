@@ -286,6 +286,62 @@
   caption: "Venture Founder spring 2026 cohort"
   storyUrl: "https://innovation.ubc.ca/news/february-02-2026/meet-51st-venture-founder-cohort"
 
+- src: "headshot-ashmin-bhattarai.jpg"
+  alt: "Professional headshot of Ashmin Bhattarai in a blue checked shirt on a tree-lined walkway with early fall colour"
+  category: headshot
+  date: 2026-10-08
+  caption: "Ashmin Bhattarai"
+  storyUrl: "https://innovation.ubc.ca/about-us/our-team"
+
+- src: "headshot-christina-larson.jpg"
+  alt: "Professional headshot of Christina Larson in a purple top on a tree-lined walkway with early fall colour"
+  category: headshot
+  date: 2026-10-08
+  caption: "Christina Larson"
+  storyUrl: "https://innovation.ubc.ca/about-us/our-team"
+
+- src: "headshot-himanshi-wadhwani.jpg"
+  alt: "Professional headshot of Himanshi Wadhwani in a plum sweater on a tree-lined walkway with early fall colour"
+  category: headshot
+  date: 2026-10-08
+  caption: "Himanshi Wadhwani"
+  storyUrl: "https://innovation.ubc.ca/about-us/our-team"
+
+- src: "headshot-jacqueline-lee.jpg"
+  alt: "Professional headshot of Jacqueline Lee in a blue sweater on a tree-lined walkway with early fall colour"
+  category: headshot
+  date: 2026-10-08
+  caption: "Jacqueline Lee"
+  storyUrl: "https://innovation.ubc.ca/about-us/our-team"
+
+- src: "headshot-jourdain-piette.jpg"
+  alt: "Professional headshot of Jourdain Piette in a blue button-up shirt on a tree-lined walkway with early fall colour"
+  category: headshot
+  date: 2026-10-08
+  caption: "Jourdain Piette"
+  storyUrl: "https://innovation.ubc.ca/about-us/our-team"
+
+- src: "headshot-maya-achuthan.jpg"
+  alt: "Professional headshot of Maya Achuthan in a dark button-up shirt on a tree-lined walkway with early fall colour"
+  category: headshot
+  date: 2026-10-08
+  caption: "Maya Achuthan"
+  storyUrl: "https://innovation.ubc.ca/about-us/our-team"
+
+- src: "headshot-nandita-chowdhury.jpg"
+  alt: "Professional headshot of Nandita Chowdhury in glasses and a plum striped shirt on a tree-lined walkway with early fall colour"
+  category: headshot
+  date: 2026-10-08
+  caption: "Nandita Chowdhury"
+  storyUrl: "https://innovation.ubc.ca/about-us/our-team"
+
+- src: "headshot-amy-strilchuk.jpg"
+  alt: "Professional headshot of Amy Strilchuk in a green top in a tree-shaded courtyard"
+  category: headshot
+  date: 2026-07-15
+  caption: "Amy Strilchuk"
+  storyUrl: "https://innovation.ubc.ca/about-us/our-team"
+
 # ---- Events (added December 2026) ----
 - src: "event-2026-innovation-ubc-fall-social.jpg"
   alt: "Guests laughing in conversation at the 2026 Innovation UBC Fall Social"
