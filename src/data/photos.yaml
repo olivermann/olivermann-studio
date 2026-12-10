@@ -300,13 +300,6 @@
   caption: "Christina Larson"
   storyUrl: "https://innovation.ubc.ca/about-us/our-team"
 
-- src: "headshot-himanshi-wadhwani.jpg"
-  alt: "Professional headshot of Himanshi Wadhwani in a plum sweater on a tree-lined walkway with early fall colour"
-  category: headshot
-  date: 2026-10-08
-  caption: "Himanshi Wadhwani"
-  storyUrl: "https://innovation.ubc.ca/about-us/our-team"
-
 - src: "headshot-jacqueline-lee.jpg"
   alt: "Professional headshot of Jacqueline Lee in a blue sweater on a tree-lined walkway with early fall colour"
   category: headshot
@@ -319,13 +312,6 @@
   category: headshot
   date: 2026-10-08
   caption: "Jourdain Piette"
-  storyUrl: "https://innovation.ubc.ca/about-us/our-team"
-
-- src: "headshot-maya-achuthan.jpg"
-  alt: "Professional headshot of Maya Achuthan in a dark button-up shirt on a tree-lined walkway with early fall colour"
-  category: headshot
-  date: 2026-10-08
-  caption: "Maya Achuthan"
   storyUrl: "https://innovation.ubc.ca/about-us/our-team"
 
 - src: "headshot-nandita-chowdhury.jpg"
