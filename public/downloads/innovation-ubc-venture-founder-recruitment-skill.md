@@ -5,7 +5,7 @@ description: "Run Innovation UBC's Venture Founder recruitment campaign end to e
 
 # Venture Founder recruitment
 
-> This is the readable version of the skill: the main SKILL.md followed by the campaign playbook it points to. The full skill also includes five more reference files (marketing plan, Asana template, copy library, storytelling, post-campaign analysis) and two scripts (a timeline builder and a campaign comparison). Download the .skill file from the case study to get everything.
+> This is the readable version of the skill: the main SKILL.md followed by the campaign playbook it points to. The full skill also includes five more reference files (marketing plan, Asana template, copy library, storytelling, post-campaign analysis) and two scripts (a timeline builder and a campaign comparison).
 
 This skill runs the twice-yearly recruitment campaign for Venture Founder, Innovation UBC's 16-week entrepreneurship program. It is built on the fall 2026 campaign, which recruited the Spring 2027 cohort (C53), beat its target with 76 applications against 70, and is documented in Oliver's case study. The aim each cycle is to repeat that system with new dates and stories, not to reinvent it.
 
