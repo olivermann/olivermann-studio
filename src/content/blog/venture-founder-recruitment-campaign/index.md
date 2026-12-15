@@ -456,7 +456,7 @@ details.accordion[open]{margin-bottom:0}
 <li>Raise awareness of the program across UBC's Vancouver and Okanagan campuses and among priority faculties.</li>
 <li>Tell the stories of Venture Founder participants and alumni.</li>
 </ol>
-<p><strong>The target of 70 applications is deliberate.</strong> The program accepts about 25 ventures, and the evaluation process is extensive. More than 70 applications would overload the program team and make the cohort too competitive for founders who are just getting started at UBC.</p>
+<p><strong>The target of 70 applications is deliberate.</strong> The program accepts about 25 ventures, and the evaluation process is extensive. More than 70 applications would overload the programs team and make the cohort too competitive for founders who are just getting started at UBC.</p>
 </div>
 </section>
 <section class="blk" id="target-audience">
@@ -468,7 +468,7 @@ details.accordion[open]{margin-bottom:0}
 <li><strong>UBC students building a startup:</strong> undergraduate and graduate students with a business idea they believe in and want to pressure-test with real customers and a cohort of fellow founders.</li>
 </ol>
 <p>The pool of eligible applicants is small and fixed. An idea on its own isn't enough to apply. A team needs to be already building a product or service, or have a venture built on intellectual property (IP) developed at UBC. A seven-week campaign can't create more of these teams, so the job is to reach as many of them as possible.</p>
-<p>New in 2026, the program team required a 60-second video pitch with every application. They added it to cut weak and AI-written applications. It also adds friction for applicants.</p>
+<p>New in 2026, the programs team required a 60-second video pitch with every application. They added it to cut weak and AI-written applications. It also adds friction for applicants.</p>
 </div>
 </section>
 <section class="blk" id="campaign-timeline">
@@ -500,7 +500,7 @@ details.accordion[open]{margin-bottom:0}
 </div>
 </figure>
 <div class="text">
-<p><strong>Extending the deadline:</strong> The program team has noticed that applicants consistently apply after the deadline, so a one-week extension is built into the campaign. The campaign still advertises October 11 as a hard deadline, then announces the extra week once the deadline passes.</p>
+<p><strong>Extending the deadline:</strong> The programs team has noticed that applicants consistently apply after the deadline, so a one-week extension is built into the campaign. The campaign still advertises October 11 as a hard deadline, then announces the extra week once the deadline passes.</p>
 </div>
 <div class="btn-row">
 <div class="btn-item"><a class="btn" href="/downloads/venture-founder-fall-2026-recruitment-marketing-plan.pdf" rel="noopener" target="_blank">View the marketing plan <span aria-hidden="true" class="arrow">→</span></a><span class="btn-meta">PDF</span></div>
@@ -910,7 +910,7 @@ Are you interested in joining the Venture Founder program? Applications for our 
 <section class="blk first" id="applications">
 <div class="text">
 <h3>The campaign received 76 applications, 6 above the target</h3>
-<p>The first objective of the campaign was to receive 70 complete applications. Hitting 76 was ideal: enough to fill a high quality cohort without overloading the program team, while still seeing 7% growth in applications year-over-year.</p>
+<p>The first objective of the campaign was to receive 70 complete applications. Hitting 76 was ideal: enough to fill a high quality cohort without overloading the programs team, while still seeing 7% growth in applications year-over-year.</p>
 </div>
 <figure class="fig goalchart" style="margin-top:36px">
 <div class="chart" data-anim="" role="img" aria-label="Bar chart. Fall 2026 received 76 applications, passing the goal of 70 by 6.">
