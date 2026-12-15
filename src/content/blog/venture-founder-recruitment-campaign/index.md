@@ -684,9 +684,6 @@ details.accordion[open]{margin-bottom:0}
 View the Claude skill (.md) <span aria-hidden="true" class="arrow">&rarr;</span>
 </a><span class="btn-meta">Markdown (.md) file</span></div>
 </div>
-<div class="text">
-<p style="font-size:14px;color:var(--muted)">Want to use it in Claude? <a href="/downloads/innovation-ubc-venture-founder-recruitment.skill" download rel="noopener">Download the full skill (.skill)</a>, which also includes the copy library, templates and scripts.</p>
-</div>
 </section>
 <div class="text" style="margin-top:96px"></div>
 <div class="text">
