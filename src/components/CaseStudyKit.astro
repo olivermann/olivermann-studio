@@ -538,10 +538,10 @@
   // ----- Side nav: underline the section being read -----
   var side = document.querySelector('.side-nav');
   if (side) {
-    var links = side.querySelectorAll('a'), heads = ['strategy', 'process', 'results'].map(function (id) { return document.getElementById(id); });
+    var links = side.querySelectorAll('a'), heads = Array.prototype.map.call(links, function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
     var spy = function () {
       var cur = -1;
-      heads.forEach(function (h, i) { if (h.getBoundingClientRect().top < window.innerHeight * 0.35) cur = i; });
+      heads.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < window.innerHeight * 0.35) cur = i; });
       links.forEach(function (l, i) { l.classList.toggle('on', i === cur); });
     };
     window.addEventListener('scroll', spy, { passive: true }); spy();
@@ -586,7 +586,7 @@
   // ----- Copy button on the email template -----
   document.querySelectorAll('.copy-btn').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var pre = btn.closest('.code-block').querySelector('pre');
+      var pre = btn.closest('.code-block').querySelector('pre, .tk');
       var done = function (ok) {
         btn.textContent = ok ? 'Copied' : 'Press Ctrl+C';
         btn.classList.toggle('copied', ok);
