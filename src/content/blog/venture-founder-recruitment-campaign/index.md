@@ -8,7 +8,7 @@ readingTime: "19 min read"
 skillsTags: ["Project Management", "Integrated Marketing", "Campaign Strategy", "|", "Storytelling", "Social Media", "Email Marketing", "|", "Web Content", "Analytics", "AI"]
 heroImage: "./hero-venture-founder-recruitment-campaign.jpg"
 heroImageAlt: "Three photos from Venture Founder events: a facilitator with raised arms in front of an audience with raised hands, two alumni speaking with a microphone, and a smiling mentor wearing a name tag."
-excerpt: "Recruitment for the Venture Founder program is Innovation UBC's most important campaign of the year."
+excerpt: "Recruitment for Venture Founder ran from September 1 to October 18. Highlights include a better-converting landing page, a custom Claude skill for production and storytelling that spotlights founders."
 ---
 
 <style>
@@ -679,7 +679,13 @@ details.accordion[open]{margin-bottom:0}
 <p>I built a custom Claude skill that can help with planning, pre-launch and campaign content, and post-campaign analysis. It holds the program facts, the campaign playbook, templates for the marketing plan and the Asana project, and approved copy for every piece of the campaign.</p>
 </div>
 <div class="btn-row">
-<div class="btn-item"><a class="btn" href="/downloads/innovation-ubc-venture-founder-recruitment.skill" download rel="noopener">Download the skill <span aria-hidden="true" class="arrow">&darr;</span></a><span class="btn-meta">SKILL</span></div>
+<div class="btn-item"><a class="btn" href="/downloads/innovation-ubc-venture-founder-recruitment-skill.md" rel="noopener" target="_blank">
+<svg aria-hidden="true" class="spark" fill="currentColor" viewbox="0 0 24 24"><path d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"></path></svg>
+View the Claude skill (.md) <span aria-hidden="true" class="arrow">&rarr;</span>
+</a><span class="btn-meta">Markdown (.md) file</span></div>
+</div>
+<div class="text">
+<p style="font-size:14px;color:var(--muted)">Want to use it in Claude? <a href="/downloads/innovation-ubc-venture-founder-recruitment.skill" download rel="noopener">Download the full skill (.skill)</a>, which also includes the copy library, templates and scripts.</p>
 </div>
 </section>
 <div class="text" style="margin-top:96px"></div>
