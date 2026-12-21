@@ -95,14 +95,23 @@ body:has(.wm-fig){overflow-x:clip}
 .wm-ev .wm-img{height:44px}
 .wm-ev .wm-h{height:7px}
 .wm-ev .wm-l:first-of-type{margin-top:8px}
-/* intake recreation */
-.case-study .intake-as .as-grid{grid-template-columns:minmax(0,1fr) 120px}
-.case-study .intake-as .as-colhead{padding-left:52px}
-.case-study .intake-as .as-task.hl{background:#f4fbfb}
-.case-study .intake-as .as-tag{font-size:12px;color:#6d6e6f;white-space:nowrap}
-.case-study .intake-as .as-note{padding:10px 20px 14px 52px;font-size:13px;line-height:1.5;color:#6d6e6f;border-bottom:1px solid #edeae9}
-.case-study .intake-as .as-task .as-name-cell span{white-space:normal}
-@media (max-width:600px){.case-study .intake-as .as-grid{grid-template-columns:minmax(0,1fr) 30px}.case-study .intake-as .as-tag{display:none}}
+/* content flow, restyled to match the recruitment post */
+.case-study .intake{background:#F3F3F3;border:1px solid var(--line);padding:clamp(18px,4vw,36px);column-gap:84px}
+.case-study .intake .node{border:1px solid var(--line);border-radius:6px;background:#fff;padding:16px 18px}
+.case-study .intake .node.soft{border-color:var(--line);font-weight:700}
+.case-study .intake .vline,.case-study .intake .vline::after{}
+.case-study .intake .vline{background:#384242}
+.case-study .intake .vline::after{border-top-color:#384242}
+.case-study .intake .intake-right{background:#fff;border:1px solid var(--line);border-radius:6px;padding:22px}
+.js .case-study .intake .intake-right{border-color:transparent}
+.js .case-study .intake.play .intake-right{border-color:var(--line)}
+.case-study .intake .ch{border:1px solid var(--line);border-radius:4px;background:#fff}
+.js .case-study .intake .ch.hl{background:#fff;color:var(--text);border-color:var(--line)}
+.js .case-study .intake.play .ch.hl,.case-study .intake .ch.hl{background:#41C0C2;color:var(--text);border-color:#41C0C2;font-weight:700}
+.case-study svg.fan path.ln{stroke:#384242}
+.case-study svg.fan path.hd{fill:#384242}
+.body .case-study .blk>ul,.body .case-study .blk>ol{margin:16px 0 0 20px}
+.body .case-study .blk>ul>li,.body .case-study .blk>ol>li{margin-bottom:10px}
 /* timeline: action on top, date below */
 .case-study .tl-7 .tl-day{font-size:14px;line-height:1.3}
 .case-study .tl-7 .tl-what{font-size:13px;font-weight:600;color:#1d8d8f;margin-top:6px}
@@ -196,11 +205,11 @@ I defined three audiences for the newsletter:
 
 I set five objectives for the newsletter:
 
-- Put the month's top priority in front of every reader.
-- Drive registrations and applications for Innovation UBC's events and programs.
-- Drive traffic to Innovation UBC's original stories, supports and resources.
-- Celebrate the impact of UBC ventures and researchers who have come through Innovation UBC's programs and services.
-- Contribute to the wider ecosystem and practise reciprocity by sharing community events and opportunities.
+1. Put the month's top priority in front of every reader.
+2. Drive registrations and applications for Innovation UBC's events and programs.
+3. Drive traffic to Innovation UBC's original stories, supports and resources.
+4. Celebrate the impact of UBC ventures and researchers who have come through Innovation UBC's programs and services.
+5. Contribute to the wider ecosystem and practise reciprocity by sharing community events and opportunities.
 
 
 </section>
@@ -223,7 +232,7 @@ I organized the newsletter into six sections that map to the objectives. The mos
 <div class="wm-row band-row"><div class="wm-sec band"><b>Owned content</b><span>Things Innovation UBC runs, hosts or publishes</span></div></div>
 <div class="wm-row"><div class="wm-sec"><p class="wm-t">1. Top story</p><div class="wm-img" style="--h:78px"></div><div class="wm-h" style="--w:70%;margin-top:12px"></div><div class="wm-l" style="--w:92%;margin-top:10px"></div><div class="wm-l" style="--w:80%"></div><span class="wm-btn sm" style="margin-top:12px;width:72px;height:18px"></span></div><div class="wm-note l"><b>Top story</b><span>Objective 1: Put the month’s top priority in front of every reader</span></div></div>
 <div class="wm-row"><div class="wm-sec"><p class="wm-t">2. Upcoming events and programs</p><div class="wm-ev"><div class="wm-img"></div><div><div class="wm-h" style="--w:60%"></div><div class="wm-l" style="--w:88%"></div><span class="wm-btn sm" style="margin-top:8px;height:14px"></span></div></div><div class="wm-ev"><div class="wm-img"></div><div><div class="wm-h" style="--w:60%"></div><div class="wm-l" style="--w:88%"></div><span class="wm-btn sm" style="margin-top:8px;height:14px"></span></div></div><div class="wm-ev"><div class="wm-img"></div><div><div class="wm-h" style="--w:60%"></div><div class="wm-l" style="--w:88%"></div><span class="wm-btn sm" style="margin-top:8px;height:14px"></span></div></div></div><div class="wm-note r"><b>Upcoming events and programs</b><span>Objective 2: Drive registrations and applications for events and programs</span></div></div>
-<div class="wm-row"><div class="wm-sec"><p class="wm-t">3. Stories</p><div class="wm-two"><div class="wm-tile"><div class="wm-img" style="--h:54px"></div><div class="wm-h" style="--w:72%;height:7px"></div><div class="wm-l" style="--w:88%"></div><span class="wm-link" style="margin-left:8px"></span></div><div class="wm-tile"><div class="wm-img" style="--h:54px"></div><div class="wm-h" style="--w:72%;height:7px"></div><div class="wm-l" style="--w:88%"></div><span class="wm-link" style="margin-left:8px"></span></div></div></div><div class="wm-note l"><b>Stories</b><span>Objective 3: Drive traffic to original stories, supports and resources</span></div></div>
+<div class="wm-row"><div class="wm-sec"><p class="wm-t">3. Stories</p><div class="wm-img" style="--h:64px"></div><div class="wm-h" style="--w:74%;height:8px;margin-top:10px"></div><div class="wm-l" style="--w:94%"></div><div class="wm-l" style="--w:70%"></div><span class="wm-btn sm" style="margin-top:9px;width:56px;height:14px"></span><div style="margin-top:16px"><div class="wm-img" style="--h:64px"></div><div class="wm-h" style="--w:74%;height:8px;margin-top:10px"></div><div class="wm-l" style="--w:94%"></div><div class="wm-l" style="--w:70%"></div><span class="wm-btn sm" style="margin-top:9px;width:56px;height:14px"></span></div></div><div class="wm-note l"><b>Stories</b><span>Objective 3: Drive traffic to original stories, supports and resources</span></div></div>
 <div class="wm-row band-row"><div class="wm-sec band"><b>Ecosystem content</b><span>Open to partner and community content</span></div></div>
 <div class="wm-row"><div class="wm-sec"><p class="wm-t">4. Recent venture and researcher news</p><div class="wm-li"><i></i><u style="--w:88%"></u></div><div class="wm-li"><i></i><u style="--w:80%"></u></div><div class="wm-li"><i></i><u style="--w:84%"></u></div><div class="wm-li"><i></i><u style="--w:72%"></u></div></div><div class="wm-note r"><b>Recent venture and researcher news</b><span>Objective 4: Celebrate the impact of UBC ventures and researchers</span></div></div>
 <div class="wm-row"><div class="wm-sec"><p class="wm-t">5. Community events and opportunities</p><div class="wm-sub" style="--w:30%;margin-top:0"></div><div class="wm-li"><i></i><u style="--w:86%"></u></div><div class="wm-li"><i></i><u style="--w:78%"></u></div><div class="wm-li"><i></i><u style="--w:82%"></u></div><div class="wm-sub" style="--w:34%"></div><div class="wm-li"><i></i><u style="--w:84%"></u></div><div class="wm-li"><i></i><u style="--w:74%"></u></div><div class="wm-li"><i></i><u style="--w:80%"></u></div></div><div class="wm-note l"><b>Community events and opportunities</b><span>Objective 5: Contribute to the wider ecosystem and practise reciprocity</span></div></div>
@@ -336,25 +345,28 @@ For each submission, I track the following information, which gives me a head st
 I built a Content Intake project in Asana for this process, and we use it to assign content to all of our channels. Anyone can forward a submission, such as a partner's event, by email straight into the project. The submission is then reviewed by Adella Teja, Innovation UBC's Digital Marketing Assistant. Adella pulls the key details and assigns it to the channels that will promote it: the website, social media, the newsletter, Slack or digital signage. Each channel gets an automatic task with all the relevant details.
 
 <figure class="fig wide">
-<figcaption class="top">A recreation of one submission in the Content Intake project in Asana. Open each section and try checking a task off.</figcaption>
-<div aria-label="Recreation of the Content Intake project in Asana, with one submission and the five channel tasks created from it" class="asana intake-as" role="group">
-<div class="as-top"><span class="as-icon"><svg fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M5 4h8M5 8h8M5 12h8"></path><circle cx="2.2" cy="4" fill="#fff" r=".6"></circle><circle cx="2.2" cy="8" fill="#fff" r=".6"></circle><circle cx="2.2" cy="12" fill="#fff" r=".6"></circle></svg></span><span class="as-name">Content Intake</span><span class="as-chev">▾</span><div class="as-right"><div class="as-stack"><span class="av a">A</span><span class="av o">O</span></div><span class="as-share">Share</span></div></div>
-<div class="as-tabs"><span>Overview</span><span class="on">List</span><span>Board</span><span>Timeline</span><span>Calendar</span><span>Workflow</span><span>Files</span></div>
-<div class="as-tool"><span class="as-add">+ Add task</span><span class="as-opts"><span>Filter</span><span>Sort</span><span>Group</span><span>Options</span></span></div>
-<div class="as-grid as-colhead"><span>Name</span><span class="h-assignee">Assignee</span></div>
-<div class="as-section"><button aria-expanded="true" class="as-sec"><span class="caret"></span>Submission</button><div class="as-rows">
-<div class="as-grid as-task done"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Entrepreneurship workshop for early-stage founders</span></div><div class="as-who"><span class="av a">A</span><span class="nm">Adella</span></div></div>
-<div class="as-note">Forwarded by email. Key details pulled out: title, link, key date, source, proposed newsletter section and notes.</div>
-</div></div>
-<div class="as-section"><button aria-expanded="true" class="as-sec"><span class="caret"></span>Assigned to each channel</button><div class="as-rows">
-<div class="as-grid as-task"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Website: Entrepreneurship workshop for early-stage founders</span></div><span class="as-tag">Automatic task</span></div>
-<div class="as-grid as-task"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Social media: Entrepreneurship workshop for early-stage founders</span></div><span class="as-tag">Automatic task</span></div>
-<div class="as-grid as-task hl"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Newsletter: Entrepreneurship workshop for early-stage founders</span></div><div class="as-who"><span class="av o">O</span><span class="nm">Oliver</span></div></div>
-<div class="as-grid as-task"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Slack: Entrepreneurship workshop for early-stage founders</span></div><span class="as-tag">Automatic task</span></div>
-<div class="as-grid as-task"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Digital signage: Entrepreneurship workshop for early-stage founders</span></div><span class="as-tag">Automatic task</span></div>
-</div></div>
-<div class="as-foot"></div>
+<div class="intake" data-anim="" id="intake">
+<div class="intake-left">
+<div class="node soft" style="--d:0s">Submission arrives by email</div>
+<div class="vline" style="--d:.4s"></div>
+<div class="node" style="--d:.65s">Content Intake project<span>Forwarded into Asana</span></div>
+<div class="vline" style="--d:1.05s"></div>
+<div class="node" id="intake-src" style="--d:1.3s">Submission is reviewed<span>Key details pulled out</span></div>
 </div>
+<div class="vline mid" style="--d:1.6s"></div>
+<div class="intake-right">
+<p class="ch-head" style="--d:1.5s">Assigned to each channel<span>Each gets an automatic task</span></p>
+<div class="ch-list">
+<div class="ch" style="--d:2.05s">Website</div>
+<div class="ch" style="--d:2.17s">Social media</div>
+<div class="ch hl" style="--d:2.29s">Newsletter</div>
+<div class="ch" style="--d:2.41s">Slack</div>
+<div class="ch" style="--d:2.53s">Digital signage</div>
+</div>
+</div>
+<svg aria-hidden="true" class="fan"></svg>
+</div>
+<figcaption><span>How a submission moves through the Content Intake project in Asana.</span></figcaption>
 </figure>
 
 
