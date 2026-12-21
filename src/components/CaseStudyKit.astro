@@ -308,7 +308,8 @@
   .side-rail { display: none; }
   @media (min-width: 1200px) {
     .side-rail { display: block; position: absolute; top: 0; bottom: 0; right: calc(100% + 64px); width: 160px; }
-    .side-nav { position: sticky; top: 40px; }
+    .side-nav { position: sticky; top: 40px; transition: opacity 0.25s ease; }
+    .side-nav.away { opacity: 0; pointer-events: none; }
     .side-nav .t-label { margin-bottom: 12px; }
     .side-nav a { display: block; padding: 6px 0 6px 14px; border-left: 2px solid var(--line); font-size: 14px; font-weight: 500; color: var(--muted); text-decoration: none !important; transition: color 0.2s, border-color 0.2s; }
     .side-nav a:hover { color: var(--text); }
@@ -545,6 +546,40 @@
       links.forEach(function (l, i) { l.classList.toggle('on', i === cur); });
     };
     window.addEventListener('scroll', spy, { passive: true }); spy();
+
+    // Fade the side nav out while a wide figure or gallery sits underneath it, and bring it back after
+    var wideSel = '.case-study figure, .case-study .sm-gallery, .case-study .tl, .case-study .table-scroll, .case-study .intake, .case-study .wf, .case-study .asana, .case-study ul.tac';
+    var wideEls = Array.prototype.slice.call(document.querySelectorAll(wideSel));
+    var ticking = false;
+    var checkOverlap = function () {
+      ticking = false;
+      if (!side.offsetParent) return;
+      var r = side.getBoundingClientRect(), hit = false;
+      for (var i = 0; i < wideEls.length && !hit; i++) {
+        var b = wideEls[i].getBoundingClientRect();
+        if (b.height && b.bottom > r.top - 8 && b.top < r.bottom + 8 && b.left < r.right + 8 && b.right > r.left) hit = true;
+      }
+      side.classList.toggle('away', hit);
+    };
+    var queueCheck = function () { if (!ticking) { ticking = true; requestAnimationFrame(checkOverlap); } };
+    window.addEventListener('scroll', queueCheck, { passive: true });
+    window.addEventListener('resize', queueCheck);
+    checkOverlap();
+
+    // Posts without their own inline "Jump to" list get one under the collaborators (or after the intro),
+    // built from the side nav links. It shows wherever the side nav does not.
+    if (!document.querySelector('.case-study .jump')) {
+      var jump = document.createElement('nav');
+      jump.className = 'jump jump-auto';
+      jump.setAttribute('aria-label', 'Jump to section');
+      var lab = document.createElement('span'); lab.className = 'jump-label'; lab.textContent = 'Jump to'; jump.appendChild(lab);
+      Array.prototype.forEach.call(links, function (a) {
+        var c = document.createElement('a'); c.href = a.getAttribute('href'); c.textContent = a.textContent; jump.appendChild(c);
+      });
+      var collab = document.querySelector('.case-study .collab');
+      if (collab) collab.insertAdjacentElement('afterend', jump);
+      else { var firstP = document.querySelector('.case-study > p'); if (firstP) firstP.insertAdjacentElement('afterend', jump); }
+    }
   }
 
   function play(el) {
