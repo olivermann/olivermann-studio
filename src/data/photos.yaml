@@ -399,6 +399,66 @@
   storyUrl: "https://innovation.ubc.ca/about-us/our-team"
 
 # ---- Events (added December 2026) ----
+- src: "event-ubc-connects-right-to-repair-2023.jpg"
+  alt: "A panelist speaks into a microphone during a panel discussion at UBC Connects at Robson Square: The Right to Repair"
+  category: event
+  date: 2023-07-29
+  caption: "UBC Connects at Robson Square: The Right to Repair"
+  flickrAlbum: "https://www.flickr.com/photos/198577887@N05/albums/72177720310177494/"
+
+- src: "event-ubc-reads-sustainability-jody-wilson-raybould-2024.jpg"
+  alt: "Steven Point and Jody Wilson-Raybould laughing on stage during UBC Reads Sustainability"
+  category: event
+  date: 2024-03-13
+  caption: "UBC Reads Sustainability with Jody Wilson-Raybould"
+  people: "Honourable Steven Point, Chancellor of UBC and former Lieutenant Governor of British Columbia, and Jody Wilson-Raybould, former Member of Parliament, former Minister of Justice and Attorney General of Canada, and bestselling author"
+  linkUrl: "https://sustain.ubc.ca/events/ubc-reads-sustainability-jody-wilson-raybould"
+
+- src: "event-ubc-partnering-in-research-conference-2023.jpg"
+  alt: "A speaker at a podium raising cedar boughs and a feathered fan during an opening at the 2023 UBC Partnering in Research Conference"
+  category: event
+  date: 2023-06-15
+  caption: "2023 UBC Partnering in Research Conference"
+  linkUrl: "https://communityengagement.ubc.ca/news-events/report-ubcs-2023-partnering-in-research-conference/"
+
+- src: "event-ubc-partnering-in-research-conference-2025.jpg"
+  alt: "Participants seated in a circle listen to a speaker at the 2025 UBC Partnering in Research Conference"
+  category: event
+  date: 2025-06-12
+  caption: "2025 UBC Partnering in Research Conference"
+  linkUrl: "https://communityengagement.ubc.ca/news/report-2025-ubc-partnering-in-research-conference/"
+
+- src: "event-stories-of-partnership-amssa-ubc-centre-for-migration-studies-2024.jpg"
+  alt: "Four panelists laughing and talking in armchairs at Stories of Partnership with AMSSA and UBC's Centre for Migration Studies"
+  category: event
+  date: 2024-05-28
+  caption: "Stories of Partnership: AMSSA & UBC's Centre for Migration Studies"
+  linkUrl: "https://communityengagement.ubc.ca/news/2024-may-cen-podcast/"
+
+- src: "event-intergenerational-march-orange-shirt-day-2022.jpg"
+  alt: "A speaker in a woven cedar hat faces a large crowd in orange shirts at the 2022 Intergenerational March to Commemorate Orange Shirt Day"
+  category: event
+  date: 2022-09-30
+  caption: "2022 Intergenerational March to Commemorate Orange Shirt Day"
+
+- src: "event-intergenerational-march-orange-shirt-day-2023.jpg"
+  alt: "A woman in a woven cedar hat laughs in conversation with two others in orange shirts at the 2023 Intergenerational March to Commemorate Orange Shirt Day"
+  category: event
+  date: 2023-09-30
+  caption: "2023 Intergenerational March to Commemorate Orange Shirt Day"
+
+- src: "event-intergenerational-march-orange-shirt-day-2024.jpg"
+  alt: "Two drummers with hand drums laughing and singing at the 2024 Intergenerational March to Commemorate Orange Shirt Day"
+  category: event
+  date: 2024-09-30
+  caption: "2024 Intergenerational March to Commemorate Orange Shirt Day"
+
+- src: "event-intergenerational-march-orange-shirt-day-2025.jpg"
+  alt: "A group of nine people in orange shirts smiling for a photo on campus at the 2025 Intergenerational March to Commemorate Orange Shirt Day"
+  category: event
+  date: 2025-09-30
+  caption: "2025 Intergenerational March to Commemorate Orange Shirt Day"
+
 - src: "event-2026-innovation-ubc-fall-social.jpg"
   alt: "Guests laughing in conversation at the 2026 Innovation UBC Fall Social"
   category: event
