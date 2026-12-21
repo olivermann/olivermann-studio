@@ -14,6 +14,76 @@
 #   linkUrl:     optional, event photos only. For a LinkedIn post or story.
 
 # ---- Headshots ----
+- src: "headshot-ryan-parissay.jpg"
+  alt: "Professional headshot of Ryan Parissay in a navy blazer and white shirt on concrete steps"
+  category: headshot
+  date: 2026-12-01
+  caption: "Ryan Parissay"
+  storyUrl: "https://innovation.ubc.ca/announcements/2026-venture-showcase-presenting-companies"
+
+- src: "headshot-ali-kuyuk.jpg"
+  alt: "Professional headshot of Dr. Ali Kuyuk in a grey blazer and blue shirt on concrete steps"
+  category: headshot
+  date: 2026-12-01
+  caption: "Dr. Ali Kuyuk"
+  storyUrl: "https://innovation.ubc.ca/announcements/2026-venture-showcase-presenting-companies"
+
+- src: "headshot-bob-mighell.jpg"
+  alt: "Professional headshot of Bob Mighell in glasses and a plaid blazer on concrete steps"
+  category: headshot
+  date: 2026-12-01
+  caption: "Bob Mighell"
+  storyUrl: "https://innovation.ubc.ca/announcements/2026-venture-showcase-presenting-companies"
+
+- src: "headshot-lily-watt.jpg"
+  alt: "Professional headshot of Lily Watt in glasses, a black blazer and a blue top on concrete steps"
+  category: headshot
+  date: 2026-12-01
+  caption: "Lily Watt"
+  storyUrl: "https://innovation.ubc.ca/announcements/2026-venture-showcase-presenting-companies"
+
+- src: "headshot-xuesen-dong.jpg"
+  alt: "Professional headshot of Dr. Xuesen Dong in a navy blazer and light blue shirt on concrete steps"
+  category: headshot
+  date: 2026-12-01
+  caption: "Dr. Xuesen Dong"
+  storyUrl: "https://innovation.ubc.ca/announcements/2026-venture-showcase-presenting-companies"
+
+- src: "headshot-makatendeka-chikumbu.jpg"
+  alt: "Professional headshot of Makatendeka Chikumbu in a tan wool coat and cream shirt on concrete steps"
+  category: headshot
+  date: 2026-12-01
+  caption: "Makatendeka Chikumbu"
+  storyUrl: "https://innovation.ubc.ca/announcements/2026-venture-showcase-presenting-companies"
+
+- src: "headshot-mofe-olagesin.jpg"
+  alt: "Professional headshot of Mofe Olagesin in a brown quarter-zip sweater on concrete steps"
+  category: headshot
+  date: 2026-12-01
+  caption: "Mofe Olagesin"
+  storyUrl: "https://innovation.ubc.ca/announcements/2026-venture-showcase-presenting-companies"
+
+- src: "headshot-saud-lingawi.jpg"
+  alt: "Professional headshot of Dr. Saud Lingawi in a black blazer and pink shirt on concrete steps"
+  category: headshot
+  date: 2026-12-01
+  caption: "Dr. Saud Lingawi"
+  storyUrl: "https://innovation.ubc.ca/announcements/2026-venture-showcase-presenting-companies"
+
+- src: "headshot-nicolas-fedrigo.jpg"
+  alt: "Professional headshot of Nicolas Fedrigo in round glasses and a grey blazer on concrete steps"
+  category: headshot
+  date: 2026-12-01
+  caption: "Nicolas Fedrigo"
+  storyUrl: "https://innovation.ubc.ca/announcements/2026-venture-showcase-presenting-companies"
+
+- src: "headshot-jim-russell.jpg"
+  alt: "Professional headshot of Jim Russell in a navy blazer and light blue shirt on concrete steps"
+  category: headshot
+  date: 2026-12-01
+  caption: "Jim Russell"
+  storyUrl: "https://innovation.ubc.ca/announcements/2026-venture-showcase-presenting-companies"
+
 - src: "headshot-hassan-pardawalla.jpg"
   alt: "Professional headshot of Hassan Pardawalla in a blue blazer on a wooden staircase"
   category: headshot
