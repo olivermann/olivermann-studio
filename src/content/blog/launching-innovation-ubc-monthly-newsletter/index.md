@@ -1,5 +1,5 @@
 ---
-title: "Launching Innovation UBC's monthly newsletter"
+title: "Launching a monthly newsletter"
 date: 2026-11-27
 types: [case-study]
 draft: false
@@ -8,8 +8,120 @@ readingTime: "11 min read"
 skillsTags: ["Project Management", "Communications Strategy", "Email Marketing", "|", "Copywriting", "Analytics", "AI", "Asana"]
 heroImage: "./hero-launching-innovation-ubc-monthly-newsletter.jpg"
 heroImageAlt: "The top of Innovation UBC's October 2026 newsletter, with the Innovation UBC Update banner and a top story about 26 new ventures joining Venture Founder"
-excerpt: "The monthly newsletter is the number one driver of event registrations by far. I walk you through how I launched it, from strategy to process to results."
+excerpt: "Innovation UBC's monthly newsletter is the number one driver of event registrations by far. Behind it: a new strategy and design, a system for collecting and curating content, and a Claude skill that speeds up drafting."
 ---
+
+<style>
+body:has(.wm-fig){overflow-x:clip}
+.wm-fig{margin:36px 0;background:#F3F3F3;border:1px solid var(--line);padding:clamp(16px,4vw,40px) clamp(12px,3vw,28px)}
+.wm-grid{max-width:980px;margin:0 auto}
+.wm-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,380px) minmax(0,1fr);align-items:stretch}
+.wm-sec{grid-column:2;background:#fff;padding:18px 22px;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.wm-row:first-child .wm-sec{border-top:1px solid var(--line);border-radius:6px 6px 0 0}
+.wm-row:last-child .wm-sec{border-radius:0 0 6px 6px}
+.wm-note{align-self:center;position:relative;padding:8px 40px;max-width:300px}
+.wm-note.l{grid-column:1;grid-row:1;justify-self:end;text-align:right}
+.wm-note.r{grid-column:3;grid-row:1;justify-self:start}
+.wm-sec{grid-row:1}
+.wm-note b{display:block;font-size:14px;font-weight:700;line-height:1.3;letter-spacing:-.005em;color:var(--text)}
+.wm-note span{display:block;margin-top:4px;font-size:12.5px;line-height:1.5;color:var(--muted)}
+.wm-note::after{content:"";position:absolute;top:50%;width:30px;height:1px;background:var(--text)}
+.wm-note::before{content:"";position:absolute;top:50%;width:5px;height:5px;margin-top:-2px;border-radius:50%;background:var(--text);z-index:1}
+.wm-note.l::after{right:0}
+.wm-note.l::before{right:-2px}
+.wm-note.r::after{left:0}
+.wm-note.r::before{left:-2px}
+.wm-t{font-size:12px;font-weight:700;letter-spacing:-.005em;margin:0 0 9px;color:var(--text)}
+.wm-h{height:10px;width:var(--w,60%);background:#1a1a1a;border-radius:2px}
+.wm-l{height:6px;width:var(--w,90%);background:#d9d9d9;border-radius:2px;margin-top:7px}
+.wm-img{background:var(--ph);border-radius:3px;height:var(--h,56px)}
+.wm-btn{display:inline-block;height:22px;width:76px;background:#111;border-radius:2px}
+.wm-btn.o{background:transparent;border:1px solid #111}
+.wm-btn.w{background:#fff}
+.wm-btn.sm{width:52px;height:16px;margin-top:9px}
+.wm-btns{display:flex;gap:10px;margin-top:12px}
+.wm-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.wm-cols.tight{gap:3px}
+.wm-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+.wm-card{border:1px solid var(--line);border-radius:3px;padding:10px}
+.wm-card .wm-l:first-child{margin-top:0}
+.wm-q{display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;align-items:start}
+.wm-av{width:38px;height:38px;border-radius:50%;background:var(--ph)}
+.wm-av.c{margin:0 auto 8px}
+.wm-person{text-align:center}
+.wm-person .wm-h{margin:0 auto}
+.wm-li{display:flex;align-items:center;gap:9px;margin-top:9px}
+.wm-li i{flex:0 0 6px;height:6px;background:#1a1a1a;border-radius:1px}
+.wm-li u{display:block;height:6px;width:var(--w,80%);background:#d9d9d9;border-radius:2px}
+.wm-sec.dark{background:#111;border-color:#111}
+.wm-sec.dark .wm-t{color:#fff}
+.wm-sec.dark .wm-h{background:#fff}
+.wm-sec.dark .wm-l{background:#555}
+.wm-sec.dark .wm-btn{background:#fff}
+.wm-sec.dark .wm-btn.o{background:transparent;border-color:#fff}
+.js .wm-row{opacity:0;transform:translateY(10px);transition:opacity .5s ease,transform .5s ease}
+.js .wm-row.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .wm-row{opacity:1;transform:none;transition:none}}
+.wm-box{border-radius:3px;padding:12px 12px 14px;text-align:center}
+.wm-box.blue{background:#E4E4E4}
+.wm-box.grey{background:var(--ph);text-align:left}
+.wm-box.blue .wm-h{margin:0 auto}
+.wm-box.blue .wm-btns{justify-content:space-between;padding:0 8%}
+.wm-box.blue .wm-btn{width:84px}
+.wm-sub{height:8px;width:var(--w,40%);background:#1a1a1a;border-radius:2px;margin-top:14px}
+.wm-photo{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0;border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.wm-photo .wm-img{height:100%;min-height:92px;border-radius:0}
+.wm-photo > div:last-child{padding:12px 14px}
+.wm-sq{aspect-ratio:1/1;height:auto}
+.wm-tile{border:1px solid var(--line);border-radius:3px;overflow:hidden;padding-bottom:10px}
+.wm-tile .wm-img{border-radius:0}
+.wm-tile .wm-h,.wm-tile .wm-l,.wm-tile .wm-btn{margin-left:8px}
+.wm-tile .wm-l{width:calc(var(--w,90%) - 16px)}
+.wm-tile .wm-h{margin-top:9px}
+.wm-link{display:block;height:5px;width:56%;border-bottom:1px solid #1a1a1a;margin-top:10px;background:none;margin-left:0}
+.wm-col{text-align:center}
+.wm-col .wm-h{margin:0 auto}
+.wm-col .wm-l{margin-left:auto;margin-right:auto}
+.wm-col .wm-link{margin:10px auto 0}
+.wm-intro{margin-top:0;margin-bottom:10px}
+@media(max-width:760px){.wm-row{grid-template-columns:minmax(0,1fr)}.wm-sec,.wm-note.l,.wm-note.r{grid-column:1;justify-self:stretch}.wm-sec{grid-row:1}.wm-note.l,.wm-note.r{grid-row:2;text-align:left;max-width:none;padding:10px 4px 14px 14px;border-left:2px solid var(--text);margin:0 0 0 4px}.wm-note::before,.wm-note::after{display:none}.wm-row:not(:first-child) .wm-sec{border-top:0}}
+
+.wm-sec.band{background:#F7F7F7;padding:10px 22px}
+.wm-sec.band b{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text)}
+.wm-sec.band span{display:block;margin-top:2px;font-size:12.5px;color:var(--muted)}
+.wm-row.band-row:not(:first-child) .wm-sec{border-top:0}
+.wm-banner{height:34px;border-radius:3px;background:#1a1a1a;margin-bottom:10px}
+.wm-ev{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;margin-top:10px}
+.wm-ev .wm-img{height:44px}
+.wm-ev .wm-h{height:7px}
+.wm-ev .wm-l:first-of-type{margin-top:8px}
+/* intake recreation */
+.case-study .intake-as .as-grid{grid-template-columns:minmax(0,1fr) 120px}
+.case-study .intake-as .as-colhead{padding-left:52px}
+.case-study .intake-as .as-task.hl{background:#f4fbfb}
+.case-study .intake-as .as-tag{font-size:12px;color:#6d6e6f;white-space:nowrap}
+.case-study .intake-as .as-note{padding:10px 20px 14px 52px;font-size:13px;line-height:1.5;color:#6d6e6f;border-bottom:1px solid #edeae9}
+.case-study .intake-as .as-task .as-name-cell span{white-space:normal}
+@media (max-width:600px){.case-study .intake-as .as-grid{grid-template-columns:minmax(0,1fr) 30px}.case-study .intake-as .as-tag{display:none}}
+/* timeline: action on top, date below */
+.case-study .tl-7 .tl-day{font-size:14px;line-height:1.3}
+.case-study .tl-7 .tl-what{font-size:13px;font-weight:600;color:#1d8d8f;margin-top:6px}
+.case-study .tl-7 .tl-steps li.later .tl-what{color:var(--muted)}
+/* results colour (same palette as the recruitment post) */
+.case-study .chart .bar.lead{background:#41C0C2}
+.case-study .chart .bar.c2{background:#C28942}
+.case-study .chart .bar.c3{background:#384242}
+.case-study table.data td.up::before{color:#1d8d8f}
+.case-study .lc .line{stroke:#41C0C2;stroke-width:2.5}
+.case-study .lc .dot{fill:#41C0C2}
+.case-study .trend[data-series="click"] .lc .line{stroke:#C28942}
+.case-study .trend[data-series="click"] .lc .dot{fill:#C28942}
+.case-study .lc .avg{stroke:#384242}
+.blk{border-top:1px solid var(--line);margin-top:56px;padding-top:44px}
+.blk.first{border-top:0;margin-top:0;padding-top:20px}
+.case-study h3{font-weight:800;font-size:17px;line-height:1.35;margin:40px 0 10px}
+.case-study .blk>h3:first-child{margin-top:0}
+</style>
 
 <div class="case-study">
 
@@ -65,6 +177,8 @@ The newsletter now goes out every month with a cohesive design. Compared to 2025
 
 ## Strategy
 
+<section class="blk first">
+
 ### Audiences
 
 I defined three audiences for the newsletter:
@@ -72,6 +186,11 @@ I defined three audiences for the newsletter:
 - UBC faculty, students and staff interested in Innovation UBC's programs, events and supports.
 - Innovation UBC's close-knit community of people involved in its programs: entrepreneurs and venture founders, mentors, and Entrepreneurs in Residence.
 - The external ecosystem: investors and funders, government and industry professionals, UBC alumni, and community members who follow Innovation UBC news, stories and events.
+
+
+</section>
+
+<section class="blk">
 
 ### Objectives
 
@@ -82,6 +201,11 @@ I set five objectives for the newsletter:
 - Drive traffic to Innovation UBC's original stories, supports and resources.
 - Celebrate the impact of UBC ventures and researchers who have come through Innovation UBC's programs and services.
 - Contribute to the wider ecosystem and practise reciprocity by sharing community events and opportunities.
+
+
+</section>
+
+<section class="blk">
 
 ### Layout and design
 
@@ -94,61 +218,42 @@ I organized the newsletter into six sections that map to the objectives. The mos
 - Community events and opportunities
 - Resource spotlight
 
-<figure class="fig wide">
-<div aria-label="Wireframe of the newsletter's six sections, each linked to the objective it serves. Sections 1 to 3 are owned content: things Innovation UBC runs, hosts or publishes. Sections 4 to 6 are open to partner and community content." class="wf" data-anim="" id="wireframe" role="img">
-<div class="wf-row" style="--d:0s">
-<div class="wf-group"><b>OWNED CONTENT</b><span>Things Innovation UBC runs, hosts or publishes</span></div>
-<div></div>
-<div class="wf-sec top"><div class="mk-banner"></div><div class="mk-img head"></div><div class="mk-line" style="--w:46%;margin-top:12px"></div></div>
-</div>
-<div class="wf-row" style="--d:0.2s">
-<div class="wf-card"><p class="wf-t">1 Top story</p><p class="wf-o">Objective 1: Put the month’s top priority in front of every reader</p></div>
-<svg aria-hidden="true" class="wf-arrow" viewbox="0 0 64 64"><path d="M4 30 C 16 12, 34 8, 56 20" pathlength="1"></path><path d="M46 12 L57 20 L45 25" pathlength="1"></path></svg>
-<div class="wf-sec"><span class="wf-circle">1</span><p class="wf-st">Top Story</p><div class="mk-img"></div><div class="mk-bar" style="--w:82%"></div><div class="mk-bar" style="--w:58%"></div><div class="mk-line"></div><div class="mk-line" style="--w:84%"></div><div class="mk-line" style="--w:72%"></div><div class="mk-btn"></div></div>
-</div>
-<div class="wf-row" style="--d:0.55s">
-<div class="wf-card"><p class="wf-t">2 Upcoming events and programs</p><p class="wf-o">Objective 2: Drive registrations and applications for events and programs</p></div>
-<svg aria-hidden="true" class="wf-arrow" viewbox="0 0 64 64"><path d="M4 30 C 16 12, 34 8, 56 20" pathlength="1"></path><path d="M46 12 L57 20 L45 25" pathlength="1"></path></svg>
-<div class="wf-sec"><span class="wf-circle">2</span><p class="wf-st">Upcoming Events and Programs</p><div class="mk-ev"><div class="mk-img sm"></div><div><div class="mk-bar thin" style="--w:30%;margin-top:2px"></div><div class="mk-bar" style="--w:88%"></div><div class="mk-line"></div><div class="mk-btn sm"></div></div></div><div class="mk-ev"><div class="mk-img sm"></div><div><div class="mk-bar thin" style="--w:30%;margin-top:2px"></div><div class="mk-bar" style="--w:88%"></div><div class="mk-line" style="--w:80%"></div><div class="mk-btn sm"></div></div></div></div>
-</div>
-<div class="wf-row" style="--d:0.9s">
-<div class="wf-card"><p class="wf-t">3 Stories</p><p class="wf-o">Objective 3: Drive traffic to original stories, supports and resources</p></div>
-<svg aria-hidden="true" class="wf-arrow" viewbox="0 0 64 64"><path d="M4 30 C 16 12, 34 8, 56 20" pathlength="1"></path><path d="M46 12 L57 20 L45 25" pathlength="1"></path></svg>
-<div class="wf-sec hatch"><span class="wf-circle">3</span><p class="wf-st">Stories</p><div class="mk-img"></div><div class="mk-bar" style="--w:80%"></div><div class="mk-bar" style="--w:52%"></div><div class="mk-line"></div><div class="mk-line" style="--w:78%"></div><div class="mk-btn"></div></div>
-</div>
-<div class="wf-row div" style="--d:1.3s">
-<div class="wf-divider"></div>
-<div class="wf-sec gap" style="grid-column:3;grid-row:1 / span 2"></div>
-<div class="wf-group" style="grid-column:1;margin-top:10px"><b>ECOSYSTEM CONTENT</b><span>Open to partner and community content</span></div>
-</div>
-<div class="wf-row eco" style="--d:1.55s">
-<div class="wf-card"><p class="wf-t">4 Recent venture and researcher news</p><p class="wf-o">Objective 4: Celebrate the impact of UBC ventures and researchers</p></div>
-<svg aria-hidden="true" class="wf-arrow" viewbox="0 0 64 64"><path d="M6 54 C 18 44, 30 22, 56 8" pathlength="1"></path><path d="M45 6 L57 8 L52 19" pathlength="1"></path></svg>
-<div class="wf-sec"><span class="wf-circle">4</span><p class="wf-st">Recent Venture and Researcher News</p><div class="mk-li"><i style="--w:88%"></i></div><div class="mk-li"><i style="--w:80%"></i></div><div class="mk-li"><i style="--w:90%"></i></div><div class="mk-li"><i style="--w:74%"></i></div><div class="mk-li"><i style="--w:82%"></i></div></div>
-</div>
-<div class="wf-row eco" style="--d:1.9s">
-<div class="wf-card"><p class="wf-t">5 Community events and opportunities</p><p class="wf-o">Objective 5: Contribute to the wider ecosystem and practise reciprocity</p></div>
-<svg aria-hidden="true" class="wf-arrow" viewbox="0 0 64 64"><path d="M6 54 C 18 44, 30 22, 56 8" pathlength="1"></path><path d="M45 6 L57 8 L52 19" pathlength="1"></path></svg>
-<div class="wf-sec"><span class="wf-circle">5</span><p class="wf-st">Community Events and Opportunities</p><div class="mk-bar thin" style="--w:26%;margin-top:12px"></div><div class="mk-li"><i style="--w:86%"></i></div><div class="mk-li"><i style="--w:76%"></i></div><div class="mk-li"><i style="--w:80%"></i></div><div class="mk-bar thin" style="--w:34%;margin-top:14px"></div><div class="mk-li"><i style="--w:78%"></i></div><div class="mk-li"><i style="--w:66%"></i></div></div>
-</div>
-<div class="wf-row eco" style="--d:2.25s">
-<div class="wf-card"><p class="wf-t">6 Resource spotlight</p><p class="wf-o">Objective 3: Drive traffic to supports and resources</p></div>
-<svg aria-hidden="true" class="wf-arrow" viewbox="0 0 64 64"><path d="M6 54 C 18 44, 30 22, 56 8" pathlength="1"></path><path d="M45 6 L57 8 L52 19" pathlength="1"></path></svg>
-<div class="wf-sec end"><span class="wf-circle">6</span><p class="wf-st">Resource Spotlight</p><div class="mk-bar" style="--w:58%;margin-top:12px"></div><div class="mk-line"></div><div class="mk-line" style="--w:84%"></div><div class="mk-line" style="--w:56%"></div><div class="mk-btn"></div></div>
-</div>
-</div>
-<figcaption><span>How the six sections map to the newsletter’s objectives.</span></figcaption>
-</figure>
+<figure class="fig wide wm-fig" aria-label="Wireframe of the newsletter’s six sections, top to bottom. Sections 1 to 3 are owned content: things Innovation UBC runs, hosts or publishes. Sections 4 to 6 are open to partner and community content. Each section has a note on the objective it serves."><div class="wm-grid">
+<div class="wm-row"><div class="wm-sec"><div class="wm-banner"></div><div class="wm-l" style="--w:38%;margin-top:0"></div></div><div class="wm-note r"><b>Header</b><span>The Innovation UBC Update banner sits above the top story</span></div></div>
+<div class="wm-row band-row"><div class="wm-sec band"><b>Owned content</b><span>Things Innovation UBC runs, hosts or publishes</span></div></div>
+<div class="wm-row"><div class="wm-sec"><p class="wm-t">1. Top story</p><div class="wm-img" style="--h:78px"></div><div class="wm-h" style="--w:70%;margin-top:12px"></div><div class="wm-l" style="--w:92%;margin-top:10px"></div><div class="wm-l" style="--w:80%"></div><span class="wm-btn sm" style="margin-top:12px;width:72px;height:18px"></span></div><div class="wm-note l"><b>Top story</b><span>Objective 1: Put the month’s top priority in front of every reader</span></div></div>
+<div class="wm-row"><div class="wm-sec"><p class="wm-t">2. Upcoming events and programs</p><div class="wm-ev"><div class="wm-img"></div><div><div class="wm-h" style="--w:60%"></div><div class="wm-l" style="--w:88%"></div><span class="wm-btn sm" style="margin-top:8px;height:14px"></span></div></div><div class="wm-ev"><div class="wm-img"></div><div><div class="wm-h" style="--w:60%"></div><div class="wm-l" style="--w:88%"></div><span class="wm-btn sm" style="margin-top:8px;height:14px"></span></div></div><div class="wm-ev"><div class="wm-img"></div><div><div class="wm-h" style="--w:60%"></div><div class="wm-l" style="--w:88%"></div><span class="wm-btn sm" style="margin-top:8px;height:14px"></span></div></div></div><div class="wm-note r"><b>Upcoming events and programs</b><span>Objective 2: Drive registrations and applications for events and programs</span></div></div>
+<div class="wm-row"><div class="wm-sec"><p class="wm-t">3. Stories</p><div class="wm-two"><div class="wm-tile"><div class="wm-img" style="--h:54px"></div><div class="wm-h" style="--w:72%;height:7px"></div><div class="wm-l" style="--w:88%"></div><span class="wm-link" style="margin-left:8px"></span></div><div class="wm-tile"><div class="wm-img" style="--h:54px"></div><div class="wm-h" style="--w:72%;height:7px"></div><div class="wm-l" style="--w:88%"></div><span class="wm-link" style="margin-left:8px"></span></div></div></div><div class="wm-note l"><b>Stories</b><span>Objective 3: Drive traffic to original stories, supports and resources</span></div></div>
+<div class="wm-row band-row"><div class="wm-sec band"><b>Ecosystem content</b><span>Open to partner and community content</span></div></div>
+<div class="wm-row"><div class="wm-sec"><p class="wm-t">4. Recent venture and researcher news</p><div class="wm-li"><i></i><u style="--w:88%"></u></div><div class="wm-li"><i></i><u style="--w:80%"></u></div><div class="wm-li"><i></i><u style="--w:84%"></u></div><div class="wm-li"><i></i><u style="--w:72%"></u></div></div><div class="wm-note r"><b>Recent venture and researcher news</b><span>Objective 4: Celebrate the impact of UBC ventures and researchers</span></div></div>
+<div class="wm-row"><div class="wm-sec"><p class="wm-t">5. Community events and opportunities</p><div class="wm-sub" style="--w:30%;margin-top:0"></div><div class="wm-li"><i></i><u style="--w:86%"></u></div><div class="wm-li"><i></i><u style="--w:78%"></u></div><div class="wm-li"><i></i><u style="--w:82%"></u></div><div class="wm-sub" style="--w:34%"></div><div class="wm-li"><i></i><u style="--w:84%"></u></div><div class="wm-li"><i></i><u style="--w:74%"></u></div><div class="wm-li"><i></i><u style="--w:80%"></u></div></div><div class="wm-note l"><b>Community events and opportunities</b><span>Objective 5: Contribute to the wider ecosystem and practise reciprocity</span></div></div>
+<div class="wm-row"><div class="wm-sec"><p class="wm-t">6. Resource spotlight</p><div class="wm-box grey"><div class="wm-h" style="--w:46%"></div><div class="wm-l" style="--w:84%;margin-top:10px"></div><div class="wm-l" style="--w:70%"></div><span class="wm-btn sm" style="width:64px;height:18px;margin-top:10px"></span></div></div><div class="wm-note r"><b>Resource spotlight</b><span>Objective 3: Drive traffic to supports and resources</span></div></div>
+</div></figure>
 
 For the first two editions, in January and February, I was on my own, so I built the design in Mailchimp from scratch. In March, Jaime Clanachan joined Innovation UBC as their designer. Jaime has taken the design much further and continues to improve it with every edition.
+
+
+</section>
+
+<section class="blk">
 
 ### Editorial guidelines
 
 I wrote editorial guidelines so every edition reads the same. This includes things like short paragraphs and active voice, speaking to the reader, making the second sentence of a story an invitation, and specific calls to action.
 
+
+</section>
+
+<section class="blk">
+
 ### Schedule
 
 The newsletter goes out on the first Tuesday of each month. Tuesday mornings had the best engagement for the newsletter I ran at my last job, so I brought that timing with me.
+
+
+</section>
+
+<section class="blk">
 
 ### See examples of recent newsletters
 
@@ -159,12 +264,15 @@ The newsletter goes out on the first Tuesday of each month. Tuesday mornings had
 
 Want to see it land in your inbox? [Subscribe to the Innovation UBC newsletter](https://ubc.us7.list-manage.com/subscribe?u=6912f2b3ab92991c5324b89d1&id=fc7f643ce5).
 
+
+</section>
+
 ## Process
 
 As a project, the newsletter takes about a week and a half, from the call for submissions to the send.
 
-<figure class="fig">
-<div class="tl" data-anim="">
+<figure class="fig wide">
+<div class="tl tl-7" data-anim="">
 <p class="tl-note">About a week and a half from the call for submissions to the send. Analytics are pulled a week later.</p>
 <div class="tl-bracket b1"><span>About a week and a half</span></div>
 <div class="tl-bracket b2"><span>A week later</span></div>
@@ -172,17 +280,19 @@ As a project, the newsletter takes about a week and a half, from the call for su
 <div aria-hidden="true" class="tl-track solid"></div>
 <div aria-hidden="true" class="tl-track dash"></div>
 <ol class="tl-steps">
-<li style="--d:0s"><span class="tl-dot"></span><span class="tl-day">Day 1</span><span class="tl-what">Call for submissions</span></li>
-<li style="--d:.27s"><span class="tl-dot"></span><span class="tl-day">Day 5</span><span class="tl-what">Outline created</span></li>
-<li style="--d:.54s"><span class="tl-dot"></span><span class="tl-day">Day 6</span><span class="tl-what">Copy drafted</span></li>
-<li style="--d:.81s"><span class="tl-dot"></span><span class="tl-day">Day 7</span><span class="tl-what">Manager review</span></li>
-<li style="--d:1.08s"><span class="tl-dot"></span><span class="tl-day">Day 8</span><span class="tl-what">Mailchimp build and review</span></li>
-<li class="send" style="--d:1.4s"><span class="tl-dot"></span><span class="tl-day">Day 9</span><span class="tl-what">Send (Tuesday)</span></li>
-<li class="later" style="--d:2.05s"><span class="tl-dot"></span><span class="tl-day">Day 15</span><span class="tl-what">Analytics pulled</span></li>
+<li style="--d:0s"><span class="tl-dot"></span><span class="tl-day">Call for submissions</span><span class="tl-what">Day 1</span></li>
+<li style="--d:.27s"><span class="tl-dot"></span><span class="tl-day">Outline created</span><span class="tl-what">Day 5</span></li>
+<li style="--d:.54s"><span class="tl-dot"></span><span class="tl-day">Copy drafted</span><span class="tl-what">Day 6</span></li>
+<li style="--d:.81s"><span class="tl-dot"></span><span class="tl-day">Manager review</span><span class="tl-what">Day 7</span></li>
+<li style="--d:1.08s"><span class="tl-dot"></span><span class="tl-day">Mailchimp build and review</span><span class="tl-what">Day 8</span></li>
+<li class="send" style="--d:1.4s"><span class="tl-dot"></span><span class="tl-day">Send (Tuesday)</span><span class="tl-what">Day 9</span></li>
+<li class="later" style="--d:2.05s"><span class="tl-dot"></span><span class="tl-day">Analytics pulled</span><span class="tl-what">Day 15</span></li>
 </ol>
 </div>
 </div>
 </figure>
+
+<section class="blk first">
 
 ### Collecting submissions
 
@@ -199,6 +309,11 @@ Content for each edition comes from three places:
 <pre>Subject: Content for the next newsletter&#10;&#10;Hi [Name],&#10;&#10;I'm putting together the next edition of the [organization] newsletter. The expected publish date is [insert date]. Are there any events, programs or opportunities you'd like me to include?&#10;&#10;You can see the last edition here: [insert link]&#10;&#10;If you have content to feature in the "upcoming events and programs" or "stories" sections, I'll need:&#10;&#10;- URL to details&#10;- Image&#10;&#10;If your content is for the "community events and opportunities" section, I'll just need the URL to details.&#10;&#10;Please let me know by [date] if you'd like anything included.&#10;&#10;Thanks,</pre>
 </div>
 </details>
+
+
+</section>
+
+<section class="blk">
 
 ### Managing submissions in Asana
 
@@ -220,30 +335,32 @@ For each submission, I track the following information, which gives me a head st
 
 I built a Content Intake project in Asana for this process, and we use it to assign content to all of our channels. Anyone can forward a submission, such as a partner's event, by email straight into the project. The submission is then reviewed by Adella Teja, Innovation UBC's Digital Marketing Assistant. Adella pulls the key details and assigns it to the channels that will promote it: the website, social media, the newsletter, Slack or digital signage. Each channel gets an automatic task with all the relevant details.
 
-<figure class="fig">
-<div class="intake" data-anim="" id="intake">
-<div class="intake-left">
-<div class="node soft" style="--d:0s">Submission arrives by email</div>
-<div class="vline" style="--d:.4s"></div>
-<div class="node" style="--d:.65s">Content Intake project<span>Forwarded into Asana</span></div>
-<div class="vline" style="--d:1.05s"></div>
-<div class="node" id="intake-src" style="--d:1.3s">Submission is reviewed<span>Key details pulled out</span></div>
+<figure class="fig wide">
+<figcaption class="top">A recreation of one submission in the Content Intake project in Asana. Open each section and try checking a task off.</figcaption>
+<div aria-label="Recreation of the Content Intake project in Asana, with one submission and the five channel tasks created from it" class="asana intake-as" role="group">
+<div class="as-top"><span class="as-icon"><svg fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M5 4h8M5 8h8M5 12h8"></path><circle cx="2.2" cy="4" fill="#fff" r=".6"></circle><circle cx="2.2" cy="8" fill="#fff" r=".6"></circle><circle cx="2.2" cy="12" fill="#fff" r=".6"></circle></svg></span><span class="as-name">Content Intake</span><span class="as-chev">▾</span><div class="as-right"><div class="as-stack"><span class="av a">A</span><span class="av o">O</span></div><span class="as-share">Share</span></div></div>
+<div class="as-tabs"><span>Overview</span><span class="on">List</span><span>Board</span><span>Timeline</span><span>Calendar</span><span>Workflow</span><span>Files</span></div>
+<div class="as-tool"><span class="as-add">+ Add task</span><span class="as-opts"><span>Filter</span><span>Sort</span><span>Group</span><span>Options</span></span></div>
+<div class="as-grid as-colhead"><span>Name</span><span class="h-assignee">Assignee</span></div>
+<div class="as-section"><button aria-expanded="true" class="as-sec"><span class="caret"></span>Submission</button><div class="as-rows">
+<div class="as-grid as-task done"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Entrepreneurship workshop for early-stage founders</span></div><div class="as-who"><span class="av a">A</span><span class="nm">Adella</span></div></div>
+<div class="as-note">Forwarded by email. Key details pulled out: title, link, key date, source, proposed newsletter section and notes.</div>
+</div></div>
+<div class="as-section"><button aria-expanded="true" class="as-sec"><span class="caret"></span>Assigned to each channel</button><div class="as-rows">
+<div class="as-grid as-task"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Website: Entrepreneurship workshop for early-stage founders</span></div><span class="as-tag">Automatic task</span></div>
+<div class="as-grid as-task"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Social media: Entrepreneurship workshop for early-stage founders</span></div><span class="as-tag">Automatic task</span></div>
+<div class="as-grid as-task hl"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Newsletter: Entrepreneurship workshop for early-stage founders</span></div><div class="as-who"><span class="av o">O</span><span class="nm">Oliver</span></div></div>
+<div class="as-grid as-task"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Slack: Entrepreneurship workshop for early-stage founders</span></div><span class="as-tag">Automatic task</span></div>
+<div class="as-grid as-task"><div class="as-name-cell"><button aria-label="Mark complete" class="as-check"><svg viewbox="0 0 10 10"><path d="M2 5.2l2 2 4-4.4" fill="none" stroke="#58a182" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6"></path></svg></button><span>Digital signage: Entrepreneurship workshop for early-stage founders</span></div><span class="as-tag">Automatic task</span></div>
+</div></div>
+<div class="as-foot"></div>
 </div>
-<div class="vline mid" style="--d:1.6s"></div>
-<div class="intake-right">
-<p class="ch-head" style="--d:1.5s">Assigned to each channel<span>Each gets an automatic task</span></p>
-<div class="ch-list">
-<div class="ch" style="--d:2.05s">Website</div>
-<div class="ch" style="--d:2.17s">Social media</div>
-<div class="ch hl" style="--d:2.29s">Newsletter</div>
-<div class="ch" style="--d:2.41s">Slack</div>
-<div class="ch" style="--d:2.53s">Digital signage</div>
-</div>
-</div>
-<svg aria-hidden="true" class="fan"></svg>
-</div>
-<figcaption><span>How a submission moves through the Content Intake project in Asana.</span></figcaption>
 </figure>
+
+
+</section>
+
+<section class="blk">
 
 ### Drafting collaboratively, with a Claude skill
 
@@ -276,6 +393,11 @@ Once the draft is complete, it goes to my manager for review. Because it's in a 
 
 Once the draft is approved, I hand the Word document to Jaime, who builds it in Mailchimp. When it's built, I do a final review and schedule the newsletter.
 
+
+</section>
+
+<section class="blk">
+
 ### Tracking results
 
 After each send, Adella logs the results in our master analytics spreadsheet, which I created to track data across all of our channels. It takes a minute and it builds a record we can learn from.
@@ -306,11 +428,17 @@ The results then feed into the monthly marketing report Adella builds. It goes t
 
 <p class="caption">The newsletter slide from the October 2026 marketing report.</p>
 
+
+</section>
+
+<section class="blk">
+
 ### Running the project in Asana
 
 I built an Asana project that manages the whole process, from the first call for content to the analytics after the send. It has a section for each stage, and every task has an owner and a due date, so everyone can see who is doing what and what comes next.
 
-<figure class="fig">
+<figure class="fig wide">
+<figcaption class="top">A recreation of the newsletter project in Asana. Try checking off a task or collapsing a section.</figcaption>
 <div aria-label="Recreation of the newsletter project in Asana" class="asana" role="group">
 <div class="as-top">
 <span class="as-icon"><svg fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.8" viewbox="0 0 16 16"><path d="M5 4h8M5 8h8M5 12h8"></path><circle cx="2.2" cy="4" fill="#fff" r=".6"></circle><circle cx="2.2" cy="8" fill="#fff" r=".6"></circle><circle cx="2.2" cy="12" fill="#fff" r=".6"></circle></svg></span>
@@ -361,12 +489,16 @@ I built an Asana project that manages the whole process, from the first call for
 </div>
 <div class="as-foot"></div>
 </div>
-<figcaption>A recreation of the newsletter project in Asana. Try checking off a task or collapsing a section.</figcaption>
 </figure>
 
 Asana makes it easy to collaborate across the team and give feedback. Because the project structure is the same every month, the project is easy to replicate, and I can keep building on it from one newsletter to the next.
 
+
+</section>
+
 ## Results
+
+<section class="blk first">
 
 ### Engagement rose on every measure and continues to grow
 
@@ -399,6 +531,11 @@ Open rates trended up through the year, from 29.9% in January to 39.6% in Novemb
 </div>
 </figure>
 
+
+</section>
+
+<section class="blk">
+
 ### Delivering on its objectives: the number one driver of event registrations
 
 When I looked at Innovation UBC's latest 2026 event data, the newsletter was the number one source of registrants. Second place wasn't even close. 37% of event registrants come from Innovation UBC's newsletter, 2x as much as the website, and 2.7x as much as social media. Equally interesting, this held true across all audiences: faculty, students, investors, industry. The newsletter was the top driver of event registrations for everyone.
@@ -410,9 +547,9 @@ When I looked at Innovation UBC's latest 2026 event data, the newsletter was the
 <span class="bar-label lead">Email newsletter</span>
 <div class="track"><div class="bar lead" style="--w:73.4%;--d:0s"></div><span class="bar-val lead" data-v="36.7" style="--d:0s">36.7%</span></div>
 <span class="bar-label">Innovation UBC website</span>
-<div class="track"><div class="bar" style="--w:36.8%;--d:.2s"></div><span class="bar-val" data-v="18.4" style="--d:.2s">18.4%</span></div>
+<div class="track"><div class="bar c2" style="--w:36.8%;--d:.2s"></div><span class="bar-val" data-v="18.4" style="--d:.2s">18.4%</span></div>
 <span class="bar-label">Social media</span>
-<div class="track"><div class="bar" style="--w:27.6%;--d:.4s"></div><span class="bar-val" data-v="13.8" style="--d:.4s">13.8%</span></div>
+<div class="track"><div class="bar c3" style="--w:27.6%;--d:.4s"></div><span class="bar-val" data-v="13.8" style="--d:.4s">13.8%</span></div>
 </div>
 <div class="bars axis-wrap" style="row-gap:0">
 <div></div>
@@ -424,6 +561,11 @@ When I looked at Innovation UBC's latest 2026 event data, the newsletter was the
 The newsletter also delivers on the other objectives I set. It puts the month's top priority in front of every reader. The top story consistently draws over 100 clicks. In October, it got 140 clicks. In November, it got 254.
 
 It also contributes to the wider ecosystem. Each edition carries 10+ community events and 10+ opportunities from partners, which makes it one of Innovation UBC's most valuable channels for reciprocity. Partners are more willing to share Innovation UBC's content when it shares theirs.
+
+
+</section>
+
+<section class="blk">
 
 ### Cutting costs by over 50%
 
@@ -450,6 +592,9 @@ Mailchimp charges by the number of contacts across all of its lists, so the size
 </div>
 </div>
 
+
+</section>
+
 ## Conclusion
 
 Innovation UBC now has a monthly newsletter. Over the last 11 months, there have been 11 newsletters. I also write a tailored Venture newsletter for current and alumni ventures in Innovation UBC's programs. It has grown from 190 to 429 recipients, with a 45% average open rate and a 5.8% average click rate.
@@ -463,3 +608,12 @@ If your unit is starting a newsletter or giving one a reset, I'd love to talk.
 </div>
 
 </div>
+
+<script>
+(function(){
+var rows=[].slice.call(document.querySelectorAll('.wm-row'));
+if(!('IntersectionObserver' in window)){rows.forEach(function(r){r.classList.add('in')})}
+else{var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+rows.forEach(function(r){io.observe(r)});}
+})();
+</script>
