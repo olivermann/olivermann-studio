@@ -387,7 +387,7 @@ details.accordion[open]{margin-bottom:0}
 .bar-label{text-align:left;margin-top:10px}
 .axis-wrap{grid-template-columns:1fr!important}
 .axis-wrap>div:first-child{display:none}
-@media(min-width:1200px) and (max-width:1359px){.side-rail{display:none}}
+@media(min-width:1200px) and (max-width:1359px){.side-rail{display:none}.body .case-study .jump{display:flex}}
 @media(min-width:1360px){.side-rail{right:calc(100% + 184px)}}
 .case-study figure.fig.wide,.case-study ul.tac{margin-left:0;width:min(880px,calc(50vw + 256px))}
 @media(max-width:700px){.case-study figure.fig.wide,.case-study ul.tac{width:100%}}
