@@ -548,21 +548,32 @@
     window.addEventListener('scroll', spy, { passive: true }); spy();
 
     // Fade the side nav out while a wide figure or gallery sits underneath it, and bring it back after
-    var wideSel = '.case-study figure, .case-study .sm-gallery, .case-study .tl, .case-study .table-scroll, .case-study .intake, .case-study .wf, .case-study .asana, .case-study ul.tac';
+    // Galleries are measured by their visible cards (clipped to the scrolling track), because the track's own box
+    // reaches past the text column even when no card is there. Other wide figures are measured as a whole.
+    var wideSel = '.case-study figure:not(.sm-card), .case-study .tl, .case-study .table-scroll, .case-study .intake, .case-study .wf, .case-study .asana, .case-study ul.tac';
     var wideEls = Array.prototype.slice.call(document.querySelectorAll(wideSel));
+    var tracks = Array.prototype.slice.call(document.querySelectorAll('.case-study .sm-gallery .sm-track'));
     var ticking = false;
+    var covers = function (b, r) { return b.width > 0 && b.height > 0 && b.bottom > r.top - 8 && b.top < r.bottom + 8 && b.left < r.right + 8 && b.right > r.left; };
     var checkOverlap = function () {
       ticking = false;
       if (!side.offsetParent) return;
-      var r = side.getBoundingClientRect(), hit = false;
-      for (var i = 0; i < wideEls.length && !hit; i++) {
-        var b = wideEls[i].getBoundingClientRect();
-        if (b.height && b.bottom > r.top - 8 && b.top < r.bottom + 8 && b.left < r.right + 8 && b.right > r.left) hit = true;
+      var r = side.getBoundingClientRect(), hit = false, i, j;
+      for (i = 0; i < wideEls.length && !hit; i++) hit = covers(wideEls[i].getBoundingClientRect(), r);
+      for (i = 0; i < tracks.length && !hit; i++) {
+        var t = tracks[i].getBoundingClientRect();
+        if (t.bottom < r.top - 8 || t.top > r.bottom + 8) continue;
+        var cards = tracks[i].children;
+        for (j = 0; j < cards.length && !hit; j++) {
+          var c = cards[j].getBoundingClientRect();
+          hit = covers({ left: Math.max(c.left, t.left), right: Math.min(c.right, t.right), top: c.top, bottom: c.bottom, width: Math.min(c.right, t.right) - Math.max(c.left, t.left), height: c.height }, r);
+        }
       }
       side.classList.toggle('away', hit);
     };
     var queueCheck = function () { if (!ticking) { ticking = true; requestAnimationFrame(checkOverlap); } };
     window.addEventListener('scroll', queueCheck, { passive: true });
+    tracks.forEach(function (t) { t.addEventListener('scroll', queueCheck, { passive: true }); });
     window.addEventListener('resize', queueCheck);
     checkOverlap();
 
