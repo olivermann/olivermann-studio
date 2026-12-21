@@ -5,7 +5,7 @@ types: [event]
 draft: false
 role: "Organizer"
 heroImage: "./investor-showcase-2026-hero.jpg"
-heroImageAlt: "The 12 presenting teams and event hosts on stage in front of the Investor Showcase welcome slide"
+heroImageAlt: "Dr. Shazhan Ahmed of Haibu Health pitching on stage in front of the Our Team slide"
 excerpt: "More than 340 people filled UBC Robson Square to hear 12 UBC ventures pitch."
 gallery:
   - src: "./investor-showcase-2026-01-group-photo.jpg"
