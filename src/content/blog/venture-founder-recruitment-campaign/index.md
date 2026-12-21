@@ -8,7 +8,7 @@ readingTime: "19 min read"
 skillsTags: ["Project Management", "Integrated Marketing", "Campaign Strategy", "|", "Storytelling", "Social Media", "Email Marketing", "|", "Web Content", "Analytics", "AI"]
 heroImage: "./hero-venture-founder-recruitment-campaign.jpg"
 heroImageAlt: "Three photos from Venture Founder events: a facilitator with raised arms in front of an audience with raised hands, two alumni speaking with a microphone, and a smiling mentor wearing a name tag."
-excerpt: "Recruitment for Venture Founder ran from September 1 to October 18. Highlights include a better-converting landing page, a custom Claude skill for production and storytelling that spotlights founders."
+excerpt: "Recruitment for Venture Founder ran from September 1 to October 18. Highlights include a better-converting landing page, a custom Claude skill for production, and a storytelling strategy that spotlights founders."
 ---
 
 <style>
