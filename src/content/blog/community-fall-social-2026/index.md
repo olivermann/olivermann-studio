@@ -1,5 +1,5 @@
 ---
-title: "Innovation UBC's 2026 Community Fall Social"
+title: "2026 Community Fall Social"
 date: 2026-10-08
 types: [event]
 draft: false
