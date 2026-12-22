@@ -4,6 +4,7 @@ import { parse } from 'yaml';
 
 // Post types drive the blog filter tabs and the home page sections.
 // writing / video / podcast together form "Storytelling".
+// award posts appear in the Speaking & Leadership group (see lib/posts.ts).
 // indigenous-engagement is a secondary tag shown under Research & Indigenous Engagement.
 const POST_TYPES = [
   'case-study',
@@ -14,6 +15,7 @@ const POST_TYPES = [
   'speaking',
   'indigenous-engagement',
   'event',
+  'award',
 ] as const;
 
 const blog = defineCollection({
