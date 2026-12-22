@@ -4,7 +4,8 @@ date: 2025-06-09
 types: [speaking]
 draft: false
 role: "Co-facilitator"
-heroVideoId: "xosFg9X_Wgk"
+heroImage: "./hero-ccec-explain-engagement.jpg"
+heroImageAlt: "Event graphic for “How to Explain Your Community Engagement Work to People Who Don’t Get It,” with portraits of Kat Cureton and Oliver Mann"
 excerpt: "Interactive workshop with Kat Cureton for community engagement professionals across Canada, hosted by Community Campus Engage Canada, on explaining the value of engagement roles and programs."
 originalUrl: "https://communityengagement.ubc.ca/events/june-9-ccec-session/"
 originalSite: "communityengagement.ubc.ca"
@@ -16,6 +17,10 @@ originalHideDate: true
 <p>The session was hosted by <a href="https://ccecanada.ca/">Community Campus Engage Canada</a> (CCEC) as part of its Community Engagement Professionals Peer Network. The network convenes staff from post-secondary institutions who manage external community-campus relationships, offering a space to share concerns, strategies, and practices in monthly meetings. The session was open to staff, brokers, and others at universities, colleges, polytechnics, and community-based organizations who coordinate or maintain community-campus relationships.</p>
 
 <p>University staff who lead and support community-university engagement play a crucial role in building partnerships, advancing institutional goals, and creating societal impact. But clearly communicating the scope and significance of that work, especially to people less familiar with it, can be challenging. In this interactive session, we practised articulating the value of our roles and advocating for our community engagement programs.</p>
+
+<h2>Watch the recording</h2>
+
+<iframe src="https://www.youtube-nocookie.com/embed/xosFg9X_Wgk" width="100%" style="aspect-ratio: 16 / 9; height: auto;" title="Recording of the workshop &quot;How to Explain Your Community Engagement Work to People Who Don’t Get It&quot; for Community Campus Engage Canada" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
 
 <h2>What participants worked on</h2>
 
