@@ -1,12 +1,12 @@
 ---
-title: "Building a Portfolio Website With AI, Innovation UBC Lunch and Learn"
+title: "Building a Simple Website With AI"
 date: 2026-10-09
 types: [speaking]
 draft: false
 role: "Presenter"
 heroImage: "./hero-ai-portfolio-website-lunch-and-learn.jpg"
 heroImageAlt: "Hands typing on a laptop with a tablet and stylus on the desk"
-excerpt: "A virtual workshop on building and launching a simple portfolio website in a weekend using Claude, basically for free."
+excerpt: "A virtual Lunch and Learn for Innovation UBC founders on building and launching a simple website using Claude. It was the most popular Innovation UBC Lunch and Learn of 2026."
 ---
 
 On October 9, 2026, I led a virtual Lunch and Learn for [Innovation UBC](https://www.linkedin.com/company/innovationubc/) on how to build a personal or venture website with AI. It was open to Venture Founder participants and alumni, HATCH companies and UBC researchers.

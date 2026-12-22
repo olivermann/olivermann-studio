@@ -6,7 +6,7 @@ draft: false
 role: "Presenter"
 heroImage: "./hero-ubc-communicators-network-ethical-storytelling.jpg"
 heroImageAlt: "Presentation slide titled “What challenges or barriers do authors face?” listing institutional and external challenges in telling stories about Indigenous engagement"
-excerpt: "A presentation to the UBC Communicators Network, attended by more than 100 communicators."
+excerpt: "A talk to the UBC Communicators Network, attended by more than 100 communicators."
 ---
 
 On March 27, 2025, I gave a presentation to the [UBC Communicators Network](https://communications.ubc.ca/?p=8436). The network is a peer group run by UBC's Communications portfolio (Brand and Marketing) for staff who handle communications or marketing across faculties, departments and units. More than 100 communicators attended.

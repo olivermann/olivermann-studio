@@ -1,11 +1,11 @@
 ---
-title: "\"How to Explain Your Community Engagement Work to People Who Don’t Get It\" (UBC CEN)"
+title: "UBC Community Engagement Network: “How to Explain Your Community Engagement Work to People Who Don’t Get It”"
 date: 2025-03-11
 types: [speaking]
 draft: false
 role: "Co-facilitator"
 heroImage: "./hero-cen-explain-engagement.jpg"
-heroImageAlt: "Event graphic for “The CEN presents: How to Explain Your Community Engagement Work to People Who Don’t Get It,” Tuesday, March 11, 2025, with portraits of Kat Cureton and Oliver Mann"
+heroImageAlt: "Title slide for “How To Explain Your Community Engagement Work To People Who Don’t Get It,” March 11, 2025, beside a purple illustration of community engagement symbols"
 excerpt: "Interactive workshop with Kat Cureton for UBC staff and librarians on explaining the value of community engagement roles and making the case for engagement programs."
 originalUrl: "https://communityengagement.ubc.ca/events/2025-march-cen-session/"
 originalSite: "communityengagement.ubc.ca"

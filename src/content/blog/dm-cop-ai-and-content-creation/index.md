@@ -6,7 +6,7 @@ draft: false
 role: "Speaker"
 heroImage: "./hero-dm-cop-ai-and-content-creation.jpg"
 heroImageAlt: "Illustration of a robot hand and a human hand bumping fists"
-excerpt: "A panel for UBC's Digital Media Community of Practice. I spoke about building a custom ChatGPT for communications work."
+excerpt: "A panel for UBC’s Digital Media Community of Practice, where I covered building a custom ChatGPT for communications work."
 ---
 
 I spoke on the “AI and Content Creation” panel for UBC's [Digital Media Community of Practice](https://dm-cop.sites.olt.ubc.ca/). The community is a space for UBC staff who produce digital media to share ideas and resources. Members present their own work, and the group also hosts technology demonstrations and guest speakers. It meets once every two months and offers working groups for members who want to pursue new initiatives.

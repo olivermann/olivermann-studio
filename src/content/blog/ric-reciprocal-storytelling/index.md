@@ -5,7 +5,7 @@ types: [speaking, research, indigenous-engagement]
 draft: false
 role: "Co-presenter"
 heroImage: "./hero-ric-reciprocal-storytelling.jpg"
-heroImageAlt: "Event graphic for “Presentation to Research Impact Canada: Challenges to Reciprocal Storytelling in Indigenous Engagement,” Thursday, August 21, 2025, with portraits of Derek Thompson and Oliver Mann"
+heroImageAlt: "Title slide for “Challenges to Reciprocal Storytelling in Indigenous Engagement,” with portraits of speakers Derek Thompson and Oliver Mann"
 excerpt: "Presentation with Derek Thompson to Research Impact Canada on the institutional challenges to reciprocal, respectful storytelling about Indigenous engagement."
 originalUrl: "https://communityengagement.ubc.ca/events/presentation-to-ric-challenges-to-reciprocal-storytelling-in-indigenous-engagement/"
 originalSite: "communityengagement.ubc.ca"

@@ -7,7 +7,7 @@ role: "Recipient"
 heroImage: "./hero-new-ways-fund-2023.jpg"
 heroImageAlt: "Oliver Mann in a black master's gown with a magenta hood, smiling on stage between two people in blue academic regalia"
 heroCaption: "Me (centre) at my graduation from Royal Roads University's Master of Arts in Professional Communication program."
-excerpt: "My thesis research was awarded $5,000 from Royal Roads University's New Ways Fund, which supports research on reconciliation, Indigenization, and decolonization."
+excerpt: "An award of $5,000 for my thesis research from Royal Roads University’s New Ways Fund, which supports research on reconciliation, Indigenization, and decolonization."
 ---
 
 I was honoured to receive $5,000 from [Royal Roads University's New Ways Fund](https://www.royalroads.ca/research/find-funding/internal-funding/new-ways-fund) in support of my thesis research.

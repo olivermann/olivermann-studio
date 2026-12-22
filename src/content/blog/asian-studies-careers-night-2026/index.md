@@ -6,7 +6,7 @@ draft: false
 role: "Speaker"
 heroImage: "./hero-asian-studies-careers-night-2026.jpg"
 heroImageAlt: "Nine people standing together in front of a UBC Department of Asian Studies banner and a thank-you slide for Asian Studies Careers Night"
-excerpt: "Invited as an alumnus to speak with UBC students about careers after graduation."
+excerpt: "An invited talk, as an alumnus, to UBC students about careers after graduation."
 ---
 
 On March 19, 2026, the UBC Department of Asian Studies invited me, as an alumnus, to speak with students at the [2026 Asian Studies Careers Night](https://asia.ubc.ca/events/event/2026-asian-studies-careers-night/) at Ponderosa Commons.

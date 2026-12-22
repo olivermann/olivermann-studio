@@ -5,8 +5,9 @@ types: [speaking, indigenous-engagement]
 draft: false
 role: "Moderator"
 heroImage: "./hero-cce-canada-ceremony-safety.jpg"
-heroImageAlt: "Event graphic for “Presentation to Community Campus Engage Canada: Ceremony and Safety in Indigenous Events, and the State of Indigenous Engagement in Canada,” Monday, September 29, 2025, with portraits of Derek Thompson and Oliver Mann"
-excerpt: "Conversation with Derek Thompson, hosted by Community Campus Engage Canada, on ceremony and safety in Indigenous events and the state of Indigenous engagement in Canada."
+heroImageAlt: "Derek Thompson speaking into a microphone at a panel table, with Oliver Mann and another panelist seated beside him, in front of a projected slide at the 2025 UBC Partnering in Research Conference"
+heroCaption: "From left to right: me, Julie Gordon, and Derek Thompson, during another talk Derek and I gave, at the 2025 UBC Partnering in Research Conference."
+excerpt: "An online conversation with Derek Thompson, Director of Indigenous Engagement for UBC’s Faculty of Medicine, hosted by Community Campus Engage Canada."
 originalUrl: "https://communityengagement.ubc.ca/events/september-29-presentation-to-cce-canada/"
 originalSite: "communityengagement.ubc.ca"
 originalHideDate: true

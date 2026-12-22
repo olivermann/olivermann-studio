@@ -3,10 +3,10 @@ title: "Plot Twists: Arts Alumni Career Stories"
 date: 2026-11-02
 types: [speaking]
 draft: false
-role: "Speaker"
+role: "Presenter"
 heroImage: "./hero-plot-twists-arts-alumni-career-stories.jpg"
 heroImageAlt: "Oliver Mann speaking at a clear podium into a handheld microphone, holding a slide clicker, in front of a UBC Faculty of Arts banner and an audience at Plot Twists: Arts Alumni Career Stories"
-excerpt: "An evening of live, pecha kucha-style storytelling where UBC Faculty of Arts alumni shared the moments that shaped their careers."
+excerpt: "An evening of live, PechaKucha-style storytelling in which UBC Faculty of Arts alumni shared the moments that shaped their careers, in front of a packed room of about 100."
 ---
 
 One of the best parts of working at UBC has always been helping students launch their careers. On November 2, I wore my alumni hat as a speaker at Plot Twists: Arts Alumni Career Stories, an evening of live storytelling presented by the UBC Faculty of Arts for students and alumni.
