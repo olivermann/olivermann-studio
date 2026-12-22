@@ -104,7 +104,8 @@ const rowLabel = (p: (typeof posts)[number]) => (isEvent(p) && p.data.role ? p.d
   // Filters + hash deep links (#case-studies, #writing, #video, #podcast,
   // #research, #events, #speaking). #storytelling is a combined writing+video+podcast
   // view used by the home page link; it has no tab of its own. The Research
-  // tab also pulls in posts tagged indigenous-engagement.
+  // tab also pulls in posts tagged indigenous-engagement, and the Speaking &
+  // Leadership tab also pulls in posts tagged award.
   const hashMap: Record<string, string> = {
     'case-studies': 'case-study',
     writing: 'writing',
@@ -118,6 +119,7 @@ const rowLabel = (p: (typeof posts)[number]) => (isEvent(p) && p.data.role ? p.d
   const groups: Record<string, string[]> = {
     storytelling: ['writing', 'video', 'podcast'],
     research: ['indigenous-engagement'],
+    speaking: ['award'],
   };
 
   function applyFilter(f: string) {
