@@ -1,5 +1,5 @@
 ---
-title: "Innovation UBC's 2026 Venture Showcase"
+title: "2026 Venture Showcase"
 date: 2026-12-01
 types: [event]
 draft: false
