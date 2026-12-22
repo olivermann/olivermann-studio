@@ -1,5 +1,5 @@
 ---
-title: "Innovation UBC's Fall 2026 Venture & Mentor Social"
+title: "Fall 2026 Venture & Mentor Social"
 date: 2026-09-17
 types: [event]
 draft: false
