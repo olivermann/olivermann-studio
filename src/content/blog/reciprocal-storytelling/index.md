@@ -1,12 +1,13 @@
 ---
 title: "Reciprocal Storytelling in Community-Based and Indigenous-Led Research"
 date: 2025-07-21
-types: [research, podcast, indigenous-engagement]
+types: [research, podcast, speaking, indigenous-engagement]
+role: "Speaker"
 draft: false
 heroImage: "./hero-reciprocal-storytelling-article.jpg"
 heroImageAlt: "Oliver Mann, Julie Gordon, and Derek Thompson standing together in front of a large wall hanging with red and black Northwest Coast style designs at the 2025 UBC Partnering in Research Conference"
 heroCaption: "From left to right: Oliver Mann, Julie Gordon, and Derek Thompson."
-excerpt: "A podcast on the ethics and responsibilities of storytelling in community-based and Indigenous-led research, and how it supports truth, reciprocity, and lasting partnerships."
+excerpt: "A panel with Derek Thompson and Julie Gordon at the 2025 UBC Partnering in Research Conference on the ethics of storytelling in community-based and Indigenous-led research, released as a podcast episode."
 originalUrl: "https://communityengagement.ubc.ca/news/reciprocal-storytelling-in-community-based-and-indigenous-led-research/"
 originalSite: "communityengagement.ubc.ca"
 ---
