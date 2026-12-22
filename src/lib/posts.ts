@@ -11,6 +11,7 @@ export const TYPE_LABELS: Record<string, string> = {
   speaking: 'Speaking',
   'indigenous-engagement': 'Indigenous Engagement',
   event: 'Event',
+  award: 'Award',
 };
 
 const STORY_TYPES = ['writing', 'video', 'podcast'];
@@ -44,9 +45,9 @@ export function researchRowPosts(posts: Post[], excludeId?: string): Post[] {
   );
 }
 
-/** Speaking & Leadership posts. */
+/** Speaking & Leadership posts (award posts are part of this group). */
 export function speakingPosts(posts: Post[]): Post[] {
-  return posts.filter((p) => p.data.types.includes('speaking'));
+  return posts.filter((p) => p.data.types.includes('speaking') || p.data.types.includes('award'));
 }
 
 /** Event posts (newest first). */
