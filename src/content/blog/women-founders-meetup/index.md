@@ -1,5 +1,5 @@
 ---
-title: "Innovation UBC's Women Founders Meetup"
+title: "Women Founders Meetup"
 date: 2026-07-23
 types: [event]
 draft: false
