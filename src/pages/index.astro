@@ -1,11 +1,11 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PostThumb from '../components/PostThumb.astro';
+import FeatureSplit from '../components/FeatureSplit.astro';
 import {
   getPublishedPosts,
   featuredPosts,
   storytellingPosts,
-  speakingPosts,
   eventPosts,
   postHref,
   isExternal,
@@ -16,33 +16,46 @@ import {
 
 const posts = await getPublishedPosts();
 
-// 5.2 Featured Case Studies: the four newest posts with featured: true. Newest = big slot, the next three = stacked rows.
-const featured = featuredPosts(posts);
-const featuredBig = featured[0];
-const featuredRows = featured.slice(1);
+// The five sections, in the same order as the resume page. These drive the jump bar and each section's #link.
+const SECTIONS = [
+  { id: 'marketing-strategy', title: 'Marketing Strategy' },
+  { id: 'multimedia-storytelling', title: 'Multimedia Storytelling' },
+  { id: 'events', title: 'Events' },
+  { id: 'leadership-and-innovation', title: 'Leadership and Innovation' },
+  { id: 'values-driven-communication', title: 'Values-Driven Communication' },
+];
 
-// 5.3 Storytelling: writing/video/podcast posts; latest 6 per filter (client-side cap).
+// Marketing Strategy: the four newest posts with featured: true. Newest = big card, the next three = smaller cards.
+const featured = featuredPosts(posts);
+
+// Leadership and Innovation, and Values-Driven Communication: picked by hand, in display order.
+// The first is the big card. To swap a card, replace the post's folder name here.
+const LEADERSHIP_IDS = [
+  'presidents-staff-award-2025',
+  'plot-twists-arts-alumni-career-stories',
+  'ai-portfolio-website-lunch-and-learn',
+  'ccec-explain-engagement',
+];
+const VALUES_IDS = [
+  'ethical-storytelling-ma-research',
+  'nuxalk-moa-exhibit',
+  'ric-reciprocal-storytelling',
+  'oral-tradition-comics',
+];
+const pick = (ids: string[]) =>
+  ids.map((id) => posts.find((p) => p.id === id)).filter((p): p is NonNullable<typeof p> => Boolean(p));
+const leadership = pick(LEADERSHIP_IDS);
+const values = pick(VALUES_IDS);
+
+// Multimedia Storytelling: writing/video/podcast posts; latest 6 per filter (client-side cap).
 const stories = storytellingPosts(posts);
 
-// 5.4 Research & Indigenous Engagement.
-const RESEARCH_BIG_ID = 'ethical-storytelling-ma-research';
-const researchBig = posts.find((p) => p.id === RESEARCH_BIG_ID);
-// Stacked rows are picked by hand, in display order (the CCE Canada post is a speaking post, so the automatic filter would skip it).
-const RESEARCH_ROW_IDS = ['nuxalk-moa-exhibit', 'cce-canada-ceremony-safety', 'reciprocal-storytelling'];
-const researchRows = RESEARCH_ROW_IDS.map((id) => posts.find((p) => p.id === id)).filter(
-  (p): p is NonNullable<typeof p> => Boolean(p)
-);
-const researchLead =
-  "My MA research examines how Canada's largest universities can use communications and storytelling to advance truth and reconciliation and strengthen their relationships with Indigenous partners.";
+// Events: the flagship events (flagship: true), newest first, on the home page. Falls back to the latest 3 if none are flagged.
+// The card excerpt starts with the event date.
+const allEvents = eventPosts(posts);
+const flagshipEvents = allEvents.filter((p) => p.data.flagship);
+const events = (flagshipEvents.length > 0 ? flagshipEvents : allEvents).slice(0, 3);
 
-// Events: latest 3 on the home page. The card excerpt starts with the event date.
-const events = eventPosts(posts).slice(0, 3);
-
-// 5.5 Speaking & Leadership: latest 3 on the home page.
-const speaking = speakingPosts(posts).slice(0, 3);
-
-const monthYear = (d: Date) =>
-  d.toLocaleDateString('en-US', { timeZone: 'UTC', month: 'short', year: 'numeric' });
 const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]];
 ---
 
@@ -58,56 +71,44 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
     <h1>Oliver Mann Studio</h1>
     <p class="typed-line">I am a <span class="typed" id="typed">communicator</span></p>
     <div class="about">
-      <p>I have 15 years of experience leading communications, marketing and events. Where I shine is helping teams and initiatives define their objectives. Then I build the strategies and systems that scale and last.</p>
-      <p>The results: audiences grow. Engagement climbs. Stories resonate. More people take part in programs. Events sell out, again and again. And my favourite part is that teams, maybe for the first time, feel their work is understood and recognized.</p>
+      <p>I have 15 years of experience leading communications, marketing and events. Where I shine is as a strategist, helping teams and initiatives clearly articulate their brand, then building systems that scale and last.</p>
+      <p>The results: Audiences grow. Engagement climbs. Stories resonate. More people take part in programs. Events sell out, again and again. And my favourite part is that teams, maybe for the first time, feel their work is understood and recognized.</p>
     </div>
   </section>
 
-  <!-- 5.2 Featured Case Studies -->
-  <section class="fade-in">
+  <!-- Jump bar: links to each section. Sticks to the top on wide screens. -->
+  <nav class="jump-bar" aria-label="Sections on this page">
+    {SECTIONS.map((s) => <a href={`#${s.id}`}>{s.title}</a>)}
+  </nav>
+
+  <!-- Marketing Strategy -->
+  <section class="fade-in" id="marketing-strategy">
     <div class="section-head">
-      <h2>Featured Case Studies</h2>
+      <h2>Marketing Strategy</h2>
+      <div class="section-intro">
+        <p>I lead integrated marketing strategy for priority initiatives. These case studies break down how I plan campaigns, manage a team and oversee projects. They also cover the systems and AI workflows I build, along with results and analytics.</p>
+      </div>
     </div>
-    <div class={featuredRows.length === 0 ? 'split single' : 'split'}>
-      {featuredBig && (
-        <a class="big-card" href={postHref(featuredBig)}>
-          <PostThumb post={featuredBig} placeholder="Hero image to come" widths={[480, 800, 1200]} sizes="(max-width: 820px) 90vw, 600px" />
-          <p class="tag">Case Study</p>
-          <h3 class="title">{featuredBig.data.title}</h3>
-          <p class="date">{longDate(featuredBig.data.date)}</p>
-          <p class="excerpt">{featuredBig.data.excerpt}</p>
-        </a>
-      )}
-      {featuredRows.length > 0 && (
-        <div class="rows">
-          {featuredRows.map((p) => (
-            <a class="row-card" href={postHref(p)}>
-              <PostThumb post={p} placeholder="Image to come" widths={[240, 480]} sizes="120px" />
-              <div>
-                <p class="tag">Case Study</p>
-                <h3 class="title">{p.data.title}</h3>
-                <p class="date">{longDate(p.data.date)}</p>
-              </div>
-            </a>
-          ))}
-        </div>
-      )}
-    </div>
+    <FeatureSplit posts={featured} />
     <div class="view-more-row">
       <a class="view-more" href="/blog/#case-studies">View more case studies &rarr;</a>
     </div>
   </section>
 
-  <!-- 5.3 Storytelling: latest 6 shown, filterable by format -->
-  <section class="fade-in">
+  <!-- Multimedia Storytelling: latest 6 shown, filterable by format -->
+  <section class="fade-in" id="multimedia-storytelling">
     <div class="section-head">
-      <h2>Storytelling</h2>
+      <h2>Multimedia Storytelling</h2>
+      <div class="section-intro">
+        <p>I drive editorial strategy. What sets me apart as a storyteller is that I can write, record podcasts, create videos and take <a href="/photography/">photographs</a> at a professional level. Today, images and video earn the attention and engagement that headlines used to, and audiences increasingly look for easy-to-consume formats like podcasts. Bringing these skills in-house saves thousands of dollars in outsourcing costs. These posts are a sample of my published work.</p>
+      </div>
     </div>
     <div class="filters" role="tablist" aria-label="Filter stories">
       <button class="active" data-filter="all">All</button>
       <button data-filter="Writing">Writing</button>
       <button data-filter="Podcast">Podcasts</button>
       <button data-filter="Video">Videos</button>
+      <a href="/photography/">Photography &rarr;</a>
     </div>
     <div class="cards" id="stories">
       {stories.map((p) => (
@@ -134,50 +135,14 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
     </div>
   </section>
 
-  <!-- 5.4 Research & Indigenous Engagement -->
-  <section class="fade-in">
-    <div class="section-head">
-      <h2>Research &amp; Indigenous Engagement</h2>
-    </div>
-    <div class="split">
-      {researchBig && (
-        <a class="big-card" href={postHref(researchBig)}>
-          <PostThumb post={researchBig} placeholder="Image to come" widths={[480, 800, 1200]} sizes="(max-width: 820px) 90vw, 600px" />
-          <p class="tag">Research</p>
-          <h3 class="title">{researchBig.data.title}</h3>
-          <p class="lead-copy">{researchLead}</p>
-        </a>
-      )}
-      <div class="rows">
-        {researchRows.map((p) => (
-          <a
-            class="row-card"
-            href={postHref(p)}
-            target={isExternal(p) ? '_blank' : undefined}
-            rel={isExternal(p) ? 'noopener' : undefined}
-          >
-            <PostThumb post={p} widths={[240, 480]} sizes="120px" />
-            <div>
-              <p class="tag">
-                {TYPE_LABELS[p.data.types[0]]} · {monthYear(p.data.date)}
-                {isExternal(p) && <span class="out">&#8599;</span>}
-              </p>
-              <h3 class="title">{p.data.title}</h3>
-            </div>
-          </a>
-        ))}
-      </div>
-    </div>
-    <div class="view-more-row">
-      <a class="view-more" href="/blog/#research">View more &rarr;</a>
-    </div>
-  </section>
-
-  <!-- Events: latest 3, same card format as Speaking & Leadership -->
+  <!-- Events: 3 flagship events, three equal cards -->
   {events.length > 0 && (
-    <section class="fade-in">
+    <section class="fade-in" id="events">
       <div class="section-head">
         <h2>Events</h2>
+        <div class="section-intro">
+          <p>I direct flagship events, from planning and promotion through to delivery. These posts recap events I've organized or co-organized, with the agenda, attendance and photos from the day.</p>
+        </div>
       </div>
       <div class="cards">
         {events.map((p) => (
@@ -197,32 +162,32 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
     </section>
   )}
 
-  <!-- 5.5 Speaking & Leadership -->
-  <section class="fade-in">
+  <!-- Leadership and Innovation -->
+  <section class="fade-in" id="leadership-and-innovation">
     <div class="section-head">
-      <h2>Speaking &amp; Leadership</h2>
+      <h2>Leadership and Innovation</h2>
+      <div class="section-intro">
+        <p>One of my "superpowers" is my ability to learn fast and build subject-matter expertise. A compliment I especially value is that I'm generous with my knowledge. I'm motivated to contribute to the growth of my team, my organization and the wider field of communications. These posts cover talks I have given across UBC and Canada, and awards I have received.</p>
+      </div>
     </div>
-    <div class="cards">
-      {speaking.map((p) => (
-        <a
-          class="card"
-          href={postHref(p)}
-          target={isExternal(p) ? '_blank' : undefined}
-          rel={isExternal(p) ? 'noopener' : undefined}
-        >
-          <PostThumb post={p} />
-          <div class="meta">
-            {p.data.role && <span>{p.data.role}</span>}
-            <span class="date">{p.data.date.getUTCFullYear()}</span>
-            {isExternal(p) && <span class="out">&#8599;</span>}
-          </div>
-          <h3 class="title">{p.data.title}</h3>
-          <p class="excerpt">{p.data.excerpt}</p>
-        </a>
-      ))}
-    </div>
+    <FeatureSplit posts={leadership} />
     <div class="view-more-row">
       <a class="view-more" href="/blog/#speaking">View more &rarr;</a>
+    </div>
+  </section>
+
+  <!-- Values-Driven Communication -->
+  <section class="fade-in" id="values-driven-communication">
+    <div class="section-head">
+      <h2>Values-Driven Communication</h2>
+      <div class="section-intro">
+        <p>Audiences now expect organizations and brands to take a stand on social issues and to make their communications diverse, equitable and inclusive. Getting it wrong risks alienating partners, reinforcing harmful narratives and damaging reputations.</p>
+        <p>I believe communications and storytelling can and should be co-created and reciprocal, and powerful tools for social justice. That is the lens I bring to my work, developed through my research on how universities can use storytelling to advance truth and reconciliation, and through my experience as Senior Communications Strategist at UBC's Office of Community Engagement. These posts cover my research, talks I've given, and stories I've produced in partnership with communities.</p>
+      </div>
+    </div>
+    <FeatureSplit posts={values} />
+    <div class="view-more-row">
+      <a class="view-more" href="/blog/#research">View more &rarr;</a>
     </div>
   </section>
 
@@ -246,6 +211,40 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
   .about { max-width: 900px; margin: 18px auto 0; text-align: left; }
   .about p { font-size: 14.5px; line-height: 1.7; color: var(--muted); }
   .about p + p { margin-top: 14px; }
+
+  /* Section descriptions: same style as the intro. */
+  .section-intro { flex-basis: 100%; max-width: 900px; margin-top: -10px; }
+  .section-intro p { font-size: 14.5px; line-height: 1.7; color: var(--muted); }
+  .section-intro p + p { margin-top: 14px; }
+  .section-intro a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Jump bar: wraps onto a few lines on phones and tablets; one sticky row on wide screens. */
+  .jump-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 24px;
+    margin-top: 32px;
+    padding: 10px 0;
+    background: var(--bg);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .jump-bar a { padding: 6px 0; font-size: 14px; font-weight: 500; color: var(--muted); white-space: nowrap; }
+  .jump-bar a:hover { color: var(--text); text-decoration: none; }
+  .jump-bar a[aria-current] { color: var(--text); box-shadow: inset 0 -2px 0 var(--text); }
+  .jump-bar + section { margin-top: clamp(40px, 7vh, 64px); }
+  section[id] { scroll-margin-top: 24px; }
+  @media (max-width: 600px) {
+    .jump-bar { justify-content: flex-start; }
+  }
+  @media (min-width: 960px) {
+    .jump-bar { position: sticky; top: 0; z-index: 10; flex-wrap: nowrap; gap: 28px; }
+    section[id] { scroll-margin-top: 88px; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    :global(html) { scroll-behavior: smooth; }
+  }
 </style>
 
 <script>
@@ -295,18 +294,56 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
     requestAnimationFrame(tick);
   }
 
+  // ---------- Jump bar: underline the section being read (wide screens, where the bar is sticky) ----------
+  const jumpLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>('.jump-bar a'));
+  const jumpSections = jumpLinks.map((a) => document.getElementById(a.hash.slice(1)));
+  const wide = window.matchMedia('(min-width: 960px)');
+  let queued = false;
+  function markCurrent() {
+    queued = false;
+    let current = -1;
+    if (wide.matches) {
+      jumpSections.forEach((s, i) => {
+        if (s && s.getBoundingClientRect().top <= 140) current = i;
+      });
+    }
+    jumpLinks.forEach((a, i) => {
+      if (i === current) a.setAttribute('aria-current', 'true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  function queueMark() {
+    if (!queued) {
+      queued = true;
+      requestAnimationFrame(markCurrent);
+    }
+  }
+  window.addEventListener('scroll', queueMark, { passive: true });
+  window.addEventListener('resize', queueMark);
+  markCurrent();
+
   // ---------- Storytelling: show latest 6 of the active filter ----------
   const cards = Array.from(
     document.querySelectorAll<HTMLElement>('#stories .card')
   );
   function applyStoryFilter(filter: string) {
-    let shown = 0;
-    cards.forEach((c) => {
-      const match = filter === 'all' || c.dataset.format === filter;
-      const visible = match && shown < 6;
-      c.classList.toggle('hidden', !visible);
-      if (visible) shown++;
-    });
+    let shown: HTMLElement[];
+    if (filter === 'all') {
+      // All = the latest two of each format, then topped up with the newest remaining, so it never mirrors a single tab.
+      const perFormat: Record<string, number> = {};
+      shown = cards.filter((c) => {
+        const f = c.dataset.format || '';
+        perFormat[f] = (perFormat[f] || 0) + 1;
+        return perFormat[f] <= 2;
+      });
+      cards.forEach((c) => {
+        if (shown.length < 6 && !shown.includes(c)) shown.push(c);
+      });
+      shown = shown.slice(0, 6);
+    } else {
+      shown = cards.filter((c) => c.dataset.format === filter).slice(0, 6);
+    }
+    cards.forEach((c) => c.classList.toggle('hidden', !shown.includes(c)));
   }
   applyStoryFilter('all');
   document
