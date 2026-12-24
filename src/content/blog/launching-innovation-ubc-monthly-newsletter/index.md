@@ -8,7 +8,7 @@ readingTime: "11 min read"
 skillsTags: ["Project Management", "Communications Strategy", "Email Marketing", "|", "Copywriting", "Analytics", "AI", "Asana"]
 heroImage: "./hero-launching-innovation-ubc-monthly-newsletter.jpg"
 heroImageAlt: "The top of Innovation UBC's October 2026 newsletter, with the Innovation UBC Update banner and a top story about 26 new ventures joining Venture Founder"
-excerpt: "Innovation UBC's monthly newsletter is the number one driver of event registrations by far. Behind it: a new strategy and design, a system for collecting and curating content, and a Claude skill that speeds up drafting."
+excerpt: "Innovation UBC's monthly newsletter is the top driver of event registrations, at 2x the website and 2.7x social media. It also raised average unique clicks per send 19% while cutting email costs 51%."
 ---
 
 <style>
@@ -165,7 +165,7 @@ The newsletter now goes out every month with a cohesive design. Compared to 2025
 </div>
 
 <div class="collab">
-<span class="t-label">Collaborators</span>
+<span class="t-label">Team</span>
 <ul><li>
 <div class="who"><strong>Adella Teja</strong><span>Digital Marketing Assistant, Innovation UBC</span></div>
 <div>Co-writing, submissions management, analytics, and mailing list management</div>
