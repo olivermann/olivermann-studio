@@ -4,6 +4,7 @@ date: 2025-06-12
 types: [event]
 draft: false
 role: "Co-organizer"
+flagship: true
 heroImage: "./partnering-in-research-2025-hero.jpg"
 heroImageAlt: "A speaker gesturing at the podium beside the Partnering in Research banner"
 excerpt: "The second Partnering in Research conference had 245 attendees at UBC Robson Square."
