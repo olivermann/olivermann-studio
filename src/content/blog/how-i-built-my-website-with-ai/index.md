@@ -7,7 +7,7 @@ featured: true
 skillsTags: ["AI", "Website Management", "Project Planning"]
 heroImage: "./hero-how-i-built-my-website-with-ai.jpg"
 heroImageAlt: "Hand-drawn wireframe sketches of the olivermann.studio home page, photography page and a blog post, drawn on dotted paper with sticky notes and a pencil"
-excerpt: "A step-by-step framework for building and launching a website with Claude in a weekend, for almost nothing, with every prompt I used."
+excerpt: "A step-by-step framework for building and launching a website with Claude, for almost nothing, with every prompt I used."
 ---
 
 <div class="long-post">
