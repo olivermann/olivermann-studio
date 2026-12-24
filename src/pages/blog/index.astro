@@ -21,24 +21,31 @@ const rowLabel = (p: (typeof posts)[number]) => (isEvent(p) && p.data.role ? p.d
 
 <BaseLayout
   title="Blog · Oliver Mann Studio"
-  description="Case studies and published work by Oliver Mann: communications case studies, writing, video, podcasts, research, and speaking."
+  description="Case studies, stories, event recaps, talks, awards and research by Oliver Mann, a Vancouver-based communicator, strategist and storyteller."
   active="blog"
 >
 <main>
   <div class="intro">
     <h1>Blog</h1>
-    <p>Case studies and published work. Pieces marked with an arrow link out to where they were originally published.</p>
+    <p>Posts marked with an arrow open on the site where they were originally published.</p>
   </div>
 
-  <div class="filters centered" role="tablist" aria-label="Filter posts">
+  <!-- Main tabs: the five home page sections, in the same order. -->
+  <div class="filters centered sections" role="group" aria-label="Filter posts by section">
     <button class="active" data-filter="all">All</button>
-    <button data-filter="case-study">Case Studies</button>
+    <button data-filter="case-study">Marketing Strategy</button>
+    <button data-filter="storytelling">Multimedia Storytelling</button>
+    <button data-filter="event">Events</button>
+    <button data-filter="speaking">Leadership and Innovation</button>
+    <button data-filter="research">Values-Driven Communication</button>
+  </div>
+
+  <!-- Format row: only shown while Multimedia Storytelling is selected. -->
+  <div class="filters centered formats" id="formats" role="group" aria-label="Filter stories by format" hidden>
+    <button data-filter="storytelling">All</button>
     <button data-filter="writing">Writing</button>
     <button data-filter="podcast">Podcasts</button>
     <button data-filter="video">Videos</button>
-    <button data-filter="research">Research &amp; Indigenous Engagement</button>
-    <button data-filter="event">Events</button>
-    <button data-filter="speaking">Speaking &amp; Leadership</button>
   </div>
 
   <div class="posts" id="posts">
@@ -68,11 +75,20 @@ const rowLabel = (p: (typeof posts)[number]) => (isEvent(p) && p.data.role ? p.d
 
 <style>
   main { max-width: 900px; margin: 0 auto; padding: 0 clamp(24px, 6vw, 80px); }
-  /* Intro matches the Photography page: centred heading, then a 720px column of left-aligned muted text. */
+  /* Intro matches the Photography page: centred heading, then muted text (centred here because it is one line). */
   .intro { margin: clamp(24px, 5vh, 44px) auto 0; }
   .intro h1 { text-align: center; font-weight: 800; font-size: clamp(32px, 4.6vw, 46px); letter-spacing: -0.02em; }
-  .intro p { max-width: 720px; margin: 18px auto 0; text-align: left; font-size: 14.5px; line-height: 1.7; color: var(--muted); }
+  .intro p { max-width: 720px; margin: 18px auto 0; text-align: center; font-size: 14.5px; line-height: 1.7; color: var(--muted); }
   .filters { justify-content: center; margin: 36px 0 8px; }
+  /* Section tabs: same type style as the home page jump bar. One row on wide screens (wider than the post list), wrapped on small ones. */
+  .filters.sections { gap: 4px 24px; }
+  .filters.sections button { font-size: 14px; letter-spacing: 0; text-transform: none; white-space: nowrap; }
+  @media (min-width: 960px) {
+    .filters.sections { flex-wrap: nowrap; gap: 28px; width: max-content; position: relative; left: 50%; transform: translateX(-50%); }
+  }
+  .filters.formats { margin: 10px 0 8px; }
+  .filters.formats[hidden] { display: none; }
+  .filters.formats button { font-size: 12px; letter-spacing: 0.02em; text-transform: none; }
   .posts { margin-top: 24px; }
   .post {
     display: grid;
@@ -101,11 +117,11 @@ const rowLabel = (p: (typeof posts)[number]) => (isEvent(p) && p.data.role ? p.d
 </style>
 
 <script>
-  // Filters + hash deep links (#case-studies, #writing, #video, #podcast,
-  // #research, #events, #speaking). #storytelling is a combined writing+video+podcast
-  // view used by the home page link; it has no tab of its own. The Research
-  // tab also pulls in posts tagged indigenous-engagement, and the Speaking &
-  // Leadership tab also pulls in posts tagged award.
+  // Filters + hash deep links (#case-studies, #storytelling, #writing, #video,
+  // #podcast, #events, #speaking, #research). The links keep their original names
+  // so older links still work. Storytelling = writing + video + podcast, and opens
+  // the format row. Values-Driven Communication (research) also pulls in posts tagged
+  // indigenous-engagement; Leadership and Innovation (speaking) also pulls in award.
   const hashMap: Record<string, string> = {
     'case-studies': 'case-study',
     writing: 'writing',
@@ -123,9 +139,16 @@ const rowLabel = (p: (typeof posts)[number]) => (isEvent(p) && p.data.role ? p.d
   };
 
   function applyFilter(f: string) {
-    document
-      .querySelectorAll<HTMLButtonElement>('.filters button')
-      .forEach((b) => b.classList.toggle('active', b.dataset.filter === f));
+    const isStory = f === 'storytelling' || groups.storytelling.includes(f);
+    const formats = document.getElementById('formats')!;
+    formats.hidden = !isStory;
+    document.querySelectorAll<HTMLButtonElement>('.filters button').forEach((b) => {
+      const inFormats = formats.contains(b);
+      // A format (e.g. Podcasts) also keeps its parent tab, Multimedia Storytelling, active.
+      const on = b.dataset.filter === (isStory && !inFormats ? 'storytelling' : f);
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', String(on));
+    });
     const match = (types: string[]) =>
       f === 'all' || types.includes(f) || types.some((t) => (groups[f] || []).includes(t));
     document.querySelectorAll<HTMLElement>('.post').forEach((p) => {
@@ -143,5 +166,5 @@ const rowLabel = (p: (typeof posts)[number]) => (isEvent(p) && p.data.role ? p.d
   });
 
   const initial = hashMap[location.hash.replace('#', '')];
-  if (initial) applyFilter(initial);
+  applyFilter(initial || 'all');
 </script>
