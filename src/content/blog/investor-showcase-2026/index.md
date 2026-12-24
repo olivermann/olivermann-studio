@@ -4,6 +4,7 @@ date: 2026-04-14
 types: [event]
 draft: false
 role: "Organizer"
+flagship: true
 heroImage: "./investor-showcase-2026-hero.jpg"
 heroImageAlt: "Dr. Shazhan Amed of Haibu Health pitching on stage in front of the Our Team slide"
 excerpt: "More than 340 people filled UBC Robson Square to hear 12 UBC ventures pitch."
