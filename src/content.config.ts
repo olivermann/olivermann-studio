@@ -46,6 +46,8 @@ const blog = defineCollection({
           .array(z.object({ src: image(), alt: z.string().min(1, 'Every gallery photo needs alt text.') }))
           .default([]),
         featured: z.boolean().default(false),
+        // Event posts shown on the home page Events row (flagship events). Falls back to the latest 3 if none are flagged.
+        flagship: z.boolean().default(false),
         featuredRank: z.number().int().min(1).max(4).optional(),
         // Republished stories: shows an "originally published on ..." note at the bottom of the post.
         // The note uses the post's own date as the original publication date.
