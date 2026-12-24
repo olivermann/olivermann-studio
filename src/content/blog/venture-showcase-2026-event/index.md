@@ -4,6 +4,7 @@ date: 2026-12-01
 types: [event]
 draft: false
 role: "Organizer"
+flagship: true
 heroImage: "./venture-showcase-2026-event-hero.jpg"
 heroImageAlt: "A V7 Agrilink presenter speaking in front of a go-to-market slide"
 excerpt: "More than 370 people filled UBC Robson Square Theatre to hear 16 UBC ventures pitch."
