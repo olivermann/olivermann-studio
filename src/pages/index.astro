@@ -86,7 +86,7 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
     <div class="section-head">
       <h2>Marketing Strategy</h2>
       <div class="section-intro">
-        <p>I lead integrated marketing strategy for priority initiatives. These case studies break down how I plan campaigns, manage a team and oversee projects. They also cover the systems and AI workflows I build, along with results and analytics.</p>
+        <p>I lead integrated marketing strategy for priority initiatives. Read case studies that break down how I plan campaigns, manage a team and oversee projects. They also cover the systems and AI workflows I build, along with results and analytics.</p>
       </div>
     </div>
     <FeatureSplit posts={featured} />
@@ -100,7 +100,7 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
     <div class="section-head">
       <h2>Multimedia Storytelling</h2>
       <div class="section-intro">
-        <p>I drive editorial strategy. What sets me apart as a storyteller is that I can write, record podcasts, create videos and take <a href="/photography/">photographs</a> at a professional level. Today, images and video earn the attention and engagement that headlines used to, and audiences increasingly look for easy-to-consume formats like podcasts. Bringing these skills in-house saves thousands of dollars in outsourcing costs. These posts are a sample of my published work.</p>
+        <p>I drive editorial strategy. What sets me apart as a storyteller is that I can write, record podcasts, create videos and take photographs at a professional level. Bringing these skills in-house saves thousands of dollars in outsourcing costs. See samples of my published work.</p>
       </div>
     </div>
     <div class="filters" role="tablist" aria-label="Filter stories">
@@ -126,7 +126,6 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
             {isExternal(p) && <span class="out">&#8599;</span>}
           </div>
           <h3 class="title">{p.data.title}</h3>
-          <p class="excerpt">{p.data.excerpt}</p>
         </a>
       ))}
     </div>
@@ -141,7 +140,7 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
       <div class="section-head">
         <h2>Events</h2>
         <div class="section-intro">
-          <p>I direct flagship events, from planning and promotion through to delivery. These posts recap events I've organized or co-organized, with the agenda, attendance and photos from the day.</p>
+          <p>I direct flagship events, from planning and promotion through to delivery. Browse recaps of events I've organized or co-organized, with the agenda, attendance and photos from the day.</p>
         </div>
       </div>
       <div class="cards">
@@ -167,7 +166,7 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
     <div class="section-head">
       <h2>Leadership and Innovation</h2>
       <div class="section-intro">
-        <p>One of my "superpowers" is my ability to learn fast and build subject-matter expertise. A compliment I especially value is that I'm generous with my knowledge. I'm motivated to contribute to the growth of my team, my organization and the wider field of communications. These posts cover talks I have given across UBC and Canada, and awards I have received.</p>
+        <p>I'm an innovator, and one of my "superpowers" is my ability to learn and quickly develop subject-matter expertise. A compliment I especially value is that I'm generous with my knowledge. I'm motivated to contribute to the growth of my team, my organization and the wider field of communications. Learn about talks I have given across UBC and Canada, and awards I have received.</p>
       </div>
     </div>
     <FeatureSplit posts={leadership} />
@@ -182,7 +181,7 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
       <h2>Values-Driven Communication</h2>
       <div class="section-intro">
         <p>Audiences now expect organizations and brands to take a stand on social issues and to make their communications diverse, equitable and inclusive. Getting it wrong risks alienating partners, reinforcing harmful narratives and damaging reputations.</p>
-        <p>I believe communications and storytelling can and should be co-created and reciprocal, and powerful tools for social justice. That is the lens I bring to my work, developed through my research on how universities can use storytelling to advance truth and reconciliation, and through my experience as Senior Communications Strategist at UBC's Office of Community Engagement. These posts cover my research, talks I've given, and stories I've produced in partnership with communities.</p>
+        <p>I believe communications and storytelling can and should be co-created and reciprocal, and powerful tools for social justice. That is the lens I bring to my work, developed through my research on how universities can use storytelling to advance truth and reconciliation, and through my experience as Senior Communications Strategist at UBC's Office of Community Engagement. Explore my research, talks I've given, and stories I've produced.</p>
       </div>
     </div>
     <FeatureSplit posts={values} />
@@ -197,18 +196,17 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
 <style>
   main { max-width: 1160px; margin: 0 auto; padding: 0 clamp(24px, 6vw, 80px); }
   section { margin-top: clamp(64px, 10vh, 104px); }
-  .hero { margin-top: clamp(28px, 5vh, 48px); text-align: center; }
-  .hero h1 { font-weight: 800; font-size: clamp(32px, 4.6vw, 46px); letter-spacing: -0.02em; }
-  .hero .typed-line { margin-top: 18px; font-size: clamp(20px, 2.6vw, 28px); font-weight: 500; min-height: 1.5em; }
-  /* Fixed-width slot keeps "I am a" from shifting while the centered line types. */
-  .hero .typed { font-weight: 800; display: inline-block; min-width: 6.6em; text-align: left; }
+  .hero { margin-top: 12px; }
+  .hero h1 { font-weight: 800; font-size: clamp(32px, 4.6vw, 46px); line-height: 1.15; letter-spacing: -0.02em; }
+  .hero .typed-line { margin-top: 12px; font-size: clamp(20px, 2.6vw, 28px); font-weight: 500; min-height: 1.5em; }
+  .hero .typed { font-weight: 800; }
   .hero .typed::after { content: ''; display: inline-block; width: 2px; height: 1em; background: var(--text); margin-left: 3px; vertical-align: -0.12em; }
   @media (prefers-reduced-motion: reduce) {
     .hero .typed::after { display: none; }
   }
 
   /* About intro: same 14.5px muted paragraph style as the Photography intro. */
-  .about { max-width: 900px; margin: 18px auto 0; text-align: left; }
+  .about { max-width: 900px; margin-top: 14px; }
   .about p { font-size: 14.5px; line-height: 1.7; color: var(--muted); }
   .about p + p { margin-top: 14px; }
 
@@ -216,15 +214,13 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
   .section-intro { flex-basis: 100%; max-width: 900px; margin-top: -10px; }
   .section-intro p { font-size: 14.5px; line-height: 1.7; color: var(--muted); }
   .section-intro p + p { margin-top: 14px; }
-  .section-intro a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
 
   /* Jump bar: wraps onto a few lines on phones and tablets; one sticky row on wide screens. */
   .jump-bar {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
     gap: 4px 24px;
-    margin-top: 32px;
+    margin-top: 28px;
     padding: 10px 0;
     background: var(--bg);
     border-top: 1px solid var(--line);
@@ -235,9 +231,6 @@ const storyFormat = (p: (typeof stories)[number]) => TYPE_LABELS[p.data.types[0]
   .jump-bar a[aria-current] { color: var(--text); box-shadow: inset 0 -2px 0 var(--text); }
   .jump-bar + section { margin-top: clamp(40px, 7vh, 64px); }
   section[id] { scroll-margin-top: 24px; }
-  @media (max-width: 600px) {
-    .jump-bar { justify-content: flex-start; }
-  }
   @media (min-width: 960px) {
     .jump-bar { position: sticky; top: 0; z-index: 10; flex-wrap: nowrap; gap: 28px; }
     section[id] { scroll-margin-top: 88px; }
