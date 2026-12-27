@@ -6,7 +6,7 @@ draft: false
 heroImage: "./hero-oral-tradition-comics.jpg"
 heroImageAlt: "Members of the Homalco Nation and the project team standing together on a dock in front of a boat"
 heroCaption: "The project team joins members of the Homalco Nation for a boat tour of their traditional territory in Bute Inlet. From left to right: Alina Pete, Valen Onstine, Biz Nijdam, Ron Hackett, Homalco Chief Darren Blaney, Elder Bill Blaney, Tchadas Leo, and Cecil and Ruth Hershler."
-excerpt: "A podcast and Q&A with Homalco Nation and UBC's Comic Studies Cluster on turning archival Elder recordings into a graphic novel that keeps the Homalco language and stories alive for a new generation."
+excerpt: "A podcast with Homalco Nation and UBC's Comic Studies Cluster on turning archival Elder recordings into a graphic novel that keeps the Homalco language and stories alive for a new generation."
 originalUrl: "https://communityengagement.ubc.ca/news/from-oral-tradition-to-comics/"
 originalSite: "communityengagement.ubc.ca"
 ---
