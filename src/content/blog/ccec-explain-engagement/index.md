@@ -6,7 +6,7 @@ draft: false
 role: "Co-facilitator"
 heroImage: "./hero-ccec-explain-engagement.jpg"
 heroImageAlt: "Event graphic for “How to Explain Your Community Engagement Work to People Who Don’t Get It,” with portraits of Kat Cureton and Oliver Mann"
-excerpt: "Interactive workshop with Kat Cureton for community engagement professionals across Canada, hosted by Community Campus Engage Canada, on explaining the value of engagement roles and programs."
+excerpt: "A workshop for community engagement professionals across Canada on explaining the value of engagement roles and programs."
 originalUrl: "https://communityengagement.ubc.ca/events/june-9-ccec-session/"
 originalSite: "communityengagement.ubc.ca"
 originalHideDate: true
