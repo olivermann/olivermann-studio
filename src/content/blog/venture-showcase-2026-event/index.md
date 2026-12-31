@@ -7,7 +7,7 @@ role: "Organizer"
 flagship: true
 heroImage: "./venture-showcase-2026-event-hero.jpg"
 heroImageAlt: "A V7 Agrilink presenter speaking in front of a go-to-market slide"
-excerpt: "More than 370 people filled UBC Robson Square Theatre to hear 16 UBC ventures pitch."
+excerpt: "More than 370 people filled UBC Robson Square Theatre to hear 16 UBC ventures pitch at Innovation UBC's biggest showcase ever."
 gallery:
   - src: "./venture-showcase-2026-event-01-mining-slide-presenter.jpg"
     alt: "A presenter speaking beside a slide that reads \"Mining more intelligently\""
@@ -43,7 +43,7 @@ gallery:
 
 The Venture Showcase is Innovation UBC's annual event spotlighting UBC ventures moving research to impact. It connects students, faculty, alumni, investors, government representatives, industry partners and community members with the next wave of UBC companies.
 
-The seventh annual Venture Showcase welcomed more than 370 guests, the largest yet. The theatre reached capacity, so we opened an overflow room with a live stream. Sixteen teams pitched: seven from Venture Founder and nine from HATCH Venture Builder.
+The seventh annual Venture Showcase reached a full theatre, so we opened an overflow room with a live stream. Sixteen teams pitched: seven from Venture Founder and nine from HATCH Venture Builder.
 
 <ul class="event-details">
   <li><strong>Date:</strong> Tuesday, December 1, 2026</li>
