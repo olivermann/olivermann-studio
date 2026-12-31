@@ -7,7 +7,7 @@ role: "Co-organizer"
 flagship: true
 heroImage: "./partnering-in-research-2025-hero.jpg"
 heroImageAlt: "A speaker gesturing at the podium beside the Partnering in Research banner"
-excerpt: "The second Partnering in Research conference had 245 attendees at UBC Robson Square."
+excerpt: "The second Partnering in Research conference sold out, with 245 attendees at UBC Robson Square. It had 61 speakers and 20 sessions, including a keynote and facilitated dialogues."
 gallery:
   - src: "./partnering-in-research-2025-01-elder-cedar-boughs.jpg"
     alt: "An Elder holding cedar boughs while speaking on stage"
