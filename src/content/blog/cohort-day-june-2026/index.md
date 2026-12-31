@@ -4,6 +4,7 @@ date: 2026-06-25
 types: [event]
 draft: false
 role: "Organizer"
+flagship: true
 heroImage: "./cohort-day-june-2026-hero.jpg"
 heroImageAlt: "Guests talking in a circle during networking"
 excerpt: "120 people filled Jack Poole Hall for venture presentations, networking and lunch."
