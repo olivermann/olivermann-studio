@@ -1106,7 +1106,7 @@ function up(){if(!bar)return;var m=tr.scrollWidth-tr.clientWidth;bar.style.left=
 tr.addEventListener('scroll',up,{passive:true});up();
 var figs=[].slice.call(tr.querySelectorAll('.sm-card'));
 g.querySelectorAll('.sm-nav button').forEach(function(b){b.addEventListener('click',function(){
-var x=tr.scrollLeft,offs=figs.map(function(f){return f.offsetLeft-tr.offsetLeft}),t;
+var x=tr.scrollLeft,offs=figs.map(function(f){return f.offsetLeft-figs[0].offsetLeft}),t;
 if(b.dataset.dir==='1'){t=offs.find(function(o){return o>x+4});if(t===undefined)t=tr.scrollWidth;}
 else{t=offs.slice().reverse().find(function(o){return o<x-4});if(t===undefined)t=0;}
 tr.scrollTo({left:t,behavior:'smooth'});});});});
