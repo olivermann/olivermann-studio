@@ -7,7 +7,7 @@ role: "Organizer"
 flagship: true
 heroImage: "./cohort-day-june-2026-hero.jpg"
 heroImageAlt: "Guests talking in a circle during networking"
-excerpt: "120 people filled Jack Poole Hall to celebrate the completion of the Venture Founder program with venture presentations, networking and lunch."
+excerpt: "A crowd of 120 celebrated the completion of the Venture Founder program at Jack Poole Hall with venture presentations, networking and lunch."
 gallery:
   - src: "./cohort-day-june-2026-01-group-photo.jpg"
     alt: "Cohort 51 founders and guests in a group photo in Jack Poole Hall"
@@ -35,7 +35,7 @@ gallery:
 
 ## About the event
 
-Cohort Day is Session 16, the final formal session of the cohort's 16-week journey. The format is a curated showcase. Each venture gives a rapid five-minute presentation on their key discoveries, pivots, and what's next, split across two presentation blocks with a networking break in between.
+Cohort Day is Session 16, the final formal session of the cohort's 16-week journey through Innovation UBC's [Venture Founder program](https://innovation.ubc.ca/entrepreneurship-ventures/entrepreneurial-pathways/venture-founder). The format is a curated showcase. Each venture gives a rapid five-minute presentation on their key discoveries, pivots, and what's next, split across two presentation blocks with a networking break in between.
 
 Guests networked over a light breakfast, the mid-morning break, and a closing lunch, while ventures hosted exhibition booths around Jack Poole Hall. Each venture received a certificate of program completion after their presentation.
 
