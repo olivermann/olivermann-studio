@@ -1,5 +1,5 @@
 ---
-title: "Launching a monthly newsletter"
+title: "Launching a Monthly Newsletter"
 date: 2026-11-27
 types: [case-study]
 draft: false
