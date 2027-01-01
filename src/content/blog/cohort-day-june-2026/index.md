@@ -7,7 +7,7 @@ role: "Organizer"
 flagship: true
 heroImage: "./cohort-day-june-2026-hero.jpg"
 heroImageAlt: "Guests talking in a circle during networking"
-excerpt: "A crowd of 120 celebrated the completion of the Venture Founder program at Jack Poole Hall with venture presentations, networking and lunch."
+excerpt: "Over 120 people gathered to celebrated the completion of the Venture Founder program at Jack Poole Hall with venture presentations, networking and lunch."
 gallery:
   - src: "./cohort-day-june-2026-01-group-photo.jpg"
     alt: "Cohort 51 founders and guests in a group photo in Jack Poole Hall"
