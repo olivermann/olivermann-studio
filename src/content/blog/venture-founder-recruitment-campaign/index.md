@@ -1,5 +1,5 @@
 ---
-title: "Running Innovation UBC's biggest recruitment campaign"
+title: "Running Innovation UBC's Biggest Recruitment Campaign"
 date: 2026-12-14
 types: [case-study]
 draft: false
