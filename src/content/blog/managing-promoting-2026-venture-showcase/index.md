@@ -1,5 +1,5 @@
 ---
-title: "Managing and promoting a sold-out showcase"
+title: "Managing and Promoting a Sold-Out Showcase"
 date: 2026-12-31
 types: [case-study]
 draft: false
