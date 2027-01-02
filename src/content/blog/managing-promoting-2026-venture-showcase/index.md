@@ -8,7 +8,7 @@ readingTime: "12 min read"
 skillsTags: ["Event Management", "Project Management", "Team Leadership", "|", "Integrated Marketing", "Email Marketing", "Social Media", "|", "Partner Relations", "Media Relations", "Analytics", "AI"]
 heroImage: "./hero-managing-promoting-2026-venture-showcase.jpg"
 heroImageAlt: "A full theatre at the 2026 Venture Showcase: a front row of guests watching the stage, with more people sitting on the steps and standing at the back."
-excerpt: "Innovation UBC's 2026 Venture Showcase drew a record 820 registrations. Learn how promotion doubled traffic to the event's announcement, and how I used Asana, AI and a playbook to manage the event."
+excerpt: "Innovation UBC's 2026 Venture Showcase drew a record 820 registrations. Learn how promotion doubled traffic to the event's announcement, and how I ran the event with Asana, AI and a playbook."
 ---
 
 <style>
